@@ -10,7 +10,7 @@ dates are yours to set**; nothing here sets them.
 | **Design Techniques** | `courses/design-techniques/planning/week-16/` | Illustrator: guided tutorials with notes, color review, then a logo and design sheet. InDesign saved in `later-indesign/` |
 | **Video & Sound** | `courses/video-and-sound/planning/week-16/` | Premiere Pro: Cinestudy multicam music video (four cameras), groups of 2 or 3, then planning their own lip sync video |
 | **Unmanned Aircraft Systems** | `courses/aviation-uas/planning/week-16/` | ODOT Module 4, then review every module for the test |
-| **Middle School CS** | `courses/middle-school-cs/planning/week-16/` | Tinkercad Circuits, building toward robotics |
+| **Middle School CS** | `courses/middle-school-cs/planning/week-16/` | Sim Lab robotics: cars Tuesday, then servos, a table, and a pinball game by Friday. Circuits saved in `later-circuits/` |
 | **Yearbook** | `courses/yearbook/planning/week-16/` | Hand out last year's books, then posted assignments |
 
 **Slides for every class:** `program/week-16-slides-prompt.md` (one deck, one slide per class).

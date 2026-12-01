@@ -1,10 +1,11 @@
 # Middle School CS Week 16: Start Here
 
-Tinkercad Circuits, building toward robotics. **Dates and quiz: set your own.**
+Sim Lab robotics: cars today, pinball by Friday. **Circuits are saved in `../later-circuits/`.**
+Due dates: set your own.
 
 | File | Who | What |
 |---|---|---|
-| `week-sheet.md` | **Post it** | This week's plan and the vocab |
-| `handouts/circuits-1.md` | **Post it** | Tuesday to Friday: first circuit, breadboard and switch, blink, crossing signal |
-| `unit-plan-TEACHER.md` | You | Circuits, code, inputs, robotics (sense, think, act), Sim Lab as a bonus. Links |
-| `program/week-16-slides-prompt.md` | You | The week's slide, one per class |
+| `week-outline.md` | **Post today** | The plan for each day and the vocab |
+| `handouts/tuesday-cars.md` | **Post today** | Build a car: three levels plus a steering challenge, 3 questions |
+| `slides/sim-lab-cars.pptx` | You | Today's slides, using your screenshots |
+| `teacher-notes.md` | You | Day-by-day mini lessons toward pinball, tips, what to send for Wednesday |
