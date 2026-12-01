@@ -3,29 +3,43 @@
 **Teacher-only.** A four-day week back from Thanksgiving, then next week. **Quiz at the end of next
 week.** Due dates are yours to set.
 
-## Computers and pairs
+## Computers and groups
 
-**Six computers run Premiere. Largest class: 12.** So: **six pairs, one computer each.**
+**Six new computers run Premiere. Largest class: 12.** Groups of **2 or 3 per computer, ideally 2.**
 
-- Give each pair **the same computer every day,** so the project and footage stay in one place. Back
+- Give each group **the same computer every day,** so the project and footage stay in one place. Back
   the project folder up to Drive at the end of each week
-- **Editor and Producer** roles, switching each class and halfway through (the handout explains them)
-- **Shared log** for each pair: one line per person per class. It shows who did what if a pair splits
-  the work unevenly
-- **Grading:** the video is shared; the three questions and the log lines are individual
-- Smaller classes can still pair up, or work solo if a computer is free
+- **Editor and Producer** roles, switching each class and halfway through. A group of 3 has two
+  Producers (the handout explains it)
+- **Shared log:** one line per person per class, so you can see who did what
+- **Grading:** the video is shared; the questions and log lines are individual
 
-## Each day: short demo, then edit
+## The footage
 
-| Day | Demo (10 to 15 min) | Pairs do |
+**Cinestudy's multicam edit challenge:** <https://cinestudy.org/2019/11/12/edit-challenge-multicam/>.
+Two songs, each filmed from **four cameras.** Each group picks one song. Cinestudy asks that edits
+credit Cinestudy. **Download it to each computer before class if you can**, since it is large and six
+groups downloading at once will be slow. Post the link on Classroom either way.
+
+## Tuesday
+
+| Time | What |
+|---|---|
+| **Start** | Slides up. New seats at the new computers, 2 or 3 per computer. Premiere open. Groups discuss: what looks different from CapCut? |
+| **Share out** | A few groups share. Name the panels as they come up: Project, Source monitor, Program monitor, Timeline |
+| **Housekeeping** | Missed presentations: you will reform groups and set makeup dates, but they wait while the project starts. Take-home quiz from before break: anyone who has not finished it needs to |
+| **Work** | `handouts/getting-started-premiere.md`: import the footage and song (the minimum), explore the timeline, plan the video with the group |
+
+## The rest of the week: short demo, then edit
+
+| Day | Demo (10 to 15 min) | Groups do |
 |---|---|---|
-| **1** | Show a finished multicam music video and point out the angle changes. Vocab: angle, master audio, scratch audio, playback, sync point. **Why scratch audio is the key:** performers lip sync to the song on set, so each camera's mic recorded the song too. That is what you line up | Organize: folder, project, import, rename |
-| **2** | **Sync live.** Song on A1, locked. Cameras on V1 and V2. Zoom into waveforms, match a peak. Check start, middle, end for drift. Nudge by frames. Mute scratch audio. Then Premiere's Synchronize (Audio) as the shortcut | Sync both cameras. Question 1 |
-| **3** | **Cutting on the beat.** Markers on beats, cut the top track, delete to reveal the bottom. Close-ups on big lines, wides on the chorus. In Premiere: Multi-Camera Source Sequence and switching angles live | Cut. Question 2 |
-| **4** | Quick check: each pair plays their last 20 seconds for another pair. In sync? | Keep cutting |
+| **Wed** | **Sync live.** Song on A1, locked. Each camera on its own track, V1 to V4. Zoom into waveforms, match a peak. Check start, middle, end for drift. Mute scratch audio. Then Premiere's Synchronize (Audio), or a Multi-Camera Source Sequence synced by audio | Sync all four cameras. Question 1 on the project handout |
+| **Thu** | **Cutting on the beat.** Markers on beats, cut the top tracks, delete to reveal what is underneath. In Premiere's multicam view, switch angles live | Cut. Question 2 |
+| **Fri** | Quick check: each group plays their last 20 seconds for another group. In sync? | Keep cutting |
 
-**Next week:** finish the cut, color match the two cameras, title, audio check, export. Quiz at the end
-of the week (`quiz-summary-for-forms.md`).
+**Next week:** finish the cut, color match the cameras, title, audio check, export. Quiz at the end of
+the week (`quiz-summary-for-forms.md`).
 
 ## Sync strategies to teach
 

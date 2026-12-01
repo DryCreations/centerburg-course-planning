@@ -8,7 +8,7 @@ dates are yours to set**; nothing here sets them.
 | Class | Folder | This week |
 |---|---|---|
 | **Design Techniques** | `courses/design-techniques/planning/week-16/` | Illustrator: guided tutorials with notes, color review, then a logo and design sheet. InDesign saved in `later-indesign/` |
-| **Video & Sound** | `courses/video-and-sound/planning/week-16/` | Multicam music video in pairs, then planning their own lip sync video |
+| **Video & Sound** | `courses/video-and-sound/planning/week-16/` | Premiere Pro: Cinestudy multicam music video (four cameras), groups of 2 or 3, then planning their own lip sync video |
 | **Unmanned Aircraft Systems** | `courses/aviation-uas/planning/week-16/` | ODOT Module 4, then review every module for the test |
 | **Middle School CS** | `courses/middle-school-cs/planning/week-16/` | Tinkercad Circuits, building toward robotics |
 | **Yearbook** | `courses/yearbook/planning/week-16/` | Hand out last year's books, then posted assignments |
@@ -21,7 +21,7 @@ dates are yours to set**; nothing here sets them.
 
 **Six computers run Premiere and InDesign.**
 
-- **Video & Sound (up to 12):** six pairs, one computer each, the same computer every day. Editor and
+- **Video & Sound (up to 12):** groups of 2 or 3 per computer (ideally 2), the same computer every day. Editor and
   Producer roles that switch each class. A shared log, one line per person per class. The video is
   graded together; the questions and log lines are individual
 - **Design Techniques (classes of 4 and 9):** pairs take turns on the Illustrator tutorials, and each

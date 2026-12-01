@@ -14,7 +14,8 @@ Rules:
 
 CONTENT
 - Multicam: editing footage of the same moment from more than one camera. Each camera's view is an angle. Coverage is all the shots and angles you can choose from.
-- Tracks: video tracks V1, V2; audio tracks A1, A2. A clip on V2 covers the clip under it on V1.
+- Tracks: video tracks V1, V2, V3; audio tracks A1, A2. A clip on a higher video track covers the clip under it.
+- Premiere Pro panels: the Project panel holds imported files, organized in bins; the Source monitor plays a clip before editing; the Program monitor plays the timeline; a sequence is one edit with its own size and frame rate. Razor tool (C) cuts a clip; Selection tool (V) selects and moves.
 - Master audio: the one clean, final soundtrack. In a music video, it is the song. Lock it so it does not move.
 - Scratch audio: the rough sound recorded by each camera's built-in mic. Used only to sync, then muted. If it is left on, you hear an echo.
 - Playback: playing the song on set so performers lip sync; it is also why each camera's scratch audio contains the song.
