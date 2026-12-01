@@ -11,7 +11,16 @@
 **7.5.3** Select appropriate kerning, leading, tracking, and other related formatting.
 
 Pick any event: a game, a concert, a club meeting, a bake sale. One flyer, built a little more each
-day. Save it as `LastName_Flyer.indd`.
+day.
+
+## Working with a partner
+
+Working alone or with a partner, as assigned. With a partner:
+
+- **Driver:** hands on the mouse and keyboard. **Navigator:** reads the steps, checks the settings,
+  and catches mistakes
+- **Switch every time a new day's section starts,** and again halfway through the period
+- Save as `LastName1_LastName2_Flyer.indd`. **Each of you answers the questions in your own copy**
 
 ---
 
@@ -51,4 +60,4 @@ InDesign?
 ## Graded on
 
 A flyer that uses margins, columns, bleed, a fitted photo, threaded text, and two paragraph styles,
-exported as a PDF. Answers to all five questions.
+exported as a PDF. Your own answers to all five questions.

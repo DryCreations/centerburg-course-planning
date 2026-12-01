@@ -1,6 +1,6 @@
 # Multicam Music Video
 
-**Video & Sound | Dec 1 to Dec 16**
+**Video & Sound | Partner project**
 
 ## Standards
 
@@ -13,9 +13,19 @@
 
 ---
 
+## Working with a partner
+
+One computer per pair.
+
+- **Editor:** hands on the keyboard. **Producer:** finds the sync points, calls the cuts, checks the
+  list, and keeps the log
+- **Switch roles every class**, and again halfway through
+- **Log:** at the end of each class, each of you writes one line in the shared log: what you did
+- **Each of you answers the questions** in your own copy
+
 ## 1. Organize (7.7.5)
 
-1. Make a folder: `LastName_MusicVideo`. Copy in the footage and the song
+1. Make a folder: `LastName1_LastName2_MusicVideo`. Copy in the footage and the song
 2. Make a new project in the same folder. Import everything
 3. Rename clips so you can tell them apart: `CamA_01`, `CamB_01`
 
@@ -50,7 +60,7 @@ plays.
 1. Match the color so both cameras look like the same day
 2. Add a title at the start: song and artist
 3. The song should land around -12 to -6 dB with no clipping
-4. Export: **H.264, 1080p**, named `LastName_MusicVideo.mp4`
+4. Export: **H.264, 1080p**, named `LastName1_LastName2_MusicVideo.mp4`
 
 **3.** Why mute the cameras' scratch audio instead of letting all three tracks play?
 
@@ -58,5 +68,6 @@ plays.
 
 ## Graded on
 
-Sync that holds to the end, cuts that land on the music, matched color, a title, clean audio, a
-correct export, and answers to all three questions.
+**Together:** sync that holds to the end, cuts that land on the music, matched color, a title, clean
+audio, and a correct export. **Each of you:** your own answers to all three questions, and your lines in
+the log.

@@ -1,43 +1,41 @@
 # Design Techniques Week 16: Starting InDesign
 
-**Teacher-only.** Tue Dec 1 to Fri Dec 4 (4 days), then the week of Dec 7. Q2 ends Fri Dec 18.
+**Teacher-only.** A four-day week back from Thanksgiving, then next week. Due dates are yours to set.
 
-**Student files:** `week-sheet.md` (post it: standards, plan, vocab for Friday's quiz) and
-`handouts/indesign-practice.md` (Tuesday to Thursday).
+## Computers and groups
 
-## Curriculum you can borrow
+**Six computers run InDesign. Classes of 4 and 9.**
 
-- **Adobe Education Exchange** (edex.adobe.com): free InDesign lesson plans, including a magazine
-  cover, a book cover, a resume, and an interactive PDF. Search "InDesign" and filter to 9 to 12
-- **Adobe's own InDesign tutorials** (helpx.adobe.com, InDesign, Learn): short videos on documents,
-  frames, and exporting. Good for students who were absent or fall behind
-- **Savvas** sells a full InDesign CTE course with an instructor guide, if you want one later
+- **Class of 4:** everyone solo, or two pairs if you want them collaborating
+- **Class of 9:** three pairs and three solos, or three groups of three. The brochure splits cleanly
+  either way: six panels, three each in a pair, two each in a trio
+- **Practice flyer:** pairs use driver and navigator, switching each day's section and halfway through
+  the period. Each student answers the questions in their own copy
+- **Brochure:** one shared file, set up together (document, swatches, styles), then each person owns
+  their panels. Grade the shared product plus each person's panels and answers
 
 ## Each day: a 10 to 15 minute demo, then build
 
 | Day | Demo | Students do |
 |---|---|---|
-| **Tue** | Why InDesign (photos in Photoshop, logos in Illustrator, pages in InDesign). New document: intent, size, margins, columns, gutter, bleed. Tour: Tools, Pages panel, Properties panel | Set up the flyer. Questions 1 and 2 |
-| **Wed** | Frames. Place (Ctrl or Cmd + D). Selection vs Direct Selection. Fitting. Threading. Overset text | Photo to the bleed, text frames, threaded text. Questions 3 and 4 |
-| **Thu** | Paragraph and character styles, leading, text wrap, layers, parent pages and page numbers. Preview (W). Export PDF, Press Quality | Styles, wrap, export. Question 5 |
-| **Fri** | **Quiz** on the week sheet vocab, then introduce the brochure | Start brochure sketches |
+| **1** | Why InDesign: photos in Photoshop, logos in Illustrator, pages in InDesign. New document: intent, size, margins, columns, gutter, bleed. Tour: Tools, Pages panel, Properties panel | Set up the flyer. Questions 1 and 2 |
+| **2** | Frames. Place (Ctrl or Cmd + D). Selection vs Direct Selection. Fitting. Threading. Overset text | Photo to the bleed, text frames, threaded text. Questions 3 and 4 |
+| **3** | Paragraph and character styles, leading, text wrap, layers, parent pages and page numbers. Preview (W). Export PDF, Press Quality | Styles, wrap, export. Question 5 |
+| **4** | **Quiz** (`quiz-summary-for-forms.md`), then introduce the brochure | Fold paper, start sketches |
 
-## Quiz, Fri Dec 4
+**Next week: the brochure** (`handouts/brochure-project.md`): sketch, set up together, build panels,
+swap for feedback, export. The content idea is their BPA brand, so the brand kit gets reused.
 
-From the vocab in `week-sheet.md`. Weight it toward situations: "your photo leaves a white edge after
-printing" (bleed), "a red plus appears" (overset), "the image moves but the frame doesn't" (Direct
-Selection), "headings need to change everywhere" (paragraph style), "which program for a brochure"
-(InDesign).
+## Adobe resources
 
-## Next week: tri-fold brochure
+- **InDesign tutorials hub:** <https://helpx.adobe.com/indesign/tutorials.html>
+- **Get Started with InDesign** (beginner, about 16 minutes): good for absent students or anyone
+  behind: <https://www.adobe.com/learn/indesign/web/get-started-indesign>
+- **Adobe Education Exchange** (free lesson plans, sign in with your Adobe account):
+  <https://edex.adobe.com>
+  - Design a book cover: <https://edex.adobe.com/teaching-resources/gWVIdS9t8>
+  - Design a magazine cover: <https://edex.adobe.com/teaching-resources/IghkFlLL6>
+  - Design a resume: <https://edex.adobe.com/teaching-resources/Yh16SBScG>
+  - Interactive PDF: <https://edex.adobe.com/teaching-resources/indesign-interactive-pdf-assignment>
 
-- **Mon:** sketch the inside and outside panels on paper (7.2.5). Set up: **Letter, landscape, 2
-  pages, 3 columns**, bleed 0.125 in
-- **Tue to Wed:** build it: a cover panel, at least two photos, styles for headings and body
-- **Thu:** peer review with a checklist, then revise (7.2.9)
-- **Fri:** export a print PDF (7.4.7). Due date your call; Dec 15 or 16 leaves room before the quarter
-  ends
-
-**Content idea:** a brochure for the brand they built for BPA. They already have a logo, fonts, and
-colors, so it reuses the brand kit and teaches layout without starting from zero. A local business or
-school club works for anyone who wants a fresh start.
+Any of the Edex lessons works as a follow-up after the brochure, or as an early-finisher choice.

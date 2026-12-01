@@ -1,6 +1,6 @@
 # Design Techniques: InDesign, Weeks of Dec 1 and Dec 7
 
-**Quiz: Friday, Dec 4.** Study the vocab below.
+**Quiz: this Friday.** Study the vocab below.
 
 ## Standards
 
@@ -30,8 +30,9 @@
 
 ## Next week
 
-**Brochure project:** a tri-fold brochure built in InDesign. Sketch it first, build it, get feedback
-from a classmate, then export a print-ready PDF. (7.2.5, 7.2.9, 7.4.7)
+**Brochure project:** a tri-fold brochure built in InDesign, alone or in a small group with the panels
+split between you. Sketch it first, build it, get feedback from another group, then export a
+print-ready PDF. (7.2.5, 7.2.9, 7.4.7)
 
 ## Vocab
 

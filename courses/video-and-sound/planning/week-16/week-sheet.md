@@ -1,6 +1,6 @@
 # Video & Sound: Multicam Music Video, Weeks of Dec 1 and Dec 7
 
-**Quiz: Friday, Dec 11.** Study the vocab below.
+**Quiz: end of next week.** Study the vocab below.
 
 ## Standards
 
@@ -19,7 +19,9 @@
 ## The project
 
 You get the footage from two cameras and the finished song. You sync them, then cut between the
-cameras to the music to make a music video.
+cameras to the music to make a music video. **You work in pairs, one computer per pair.**
+
+After this, your group plans and shoots its own lip sync music video, and edits it the same way.
 
 ## This week
 
@@ -34,7 +36,7 @@ cameras to the music to make a music video.
 ## Next week
 
 Finish the cut, match the color between cameras, add titles, check the audio, and export. Quiz
-Friday. (7.7.6, 7.8.8, 7.7.8)
+at the end of the week. (7.7.6, 7.8.8, 7.7.8)
 
 ## Vocab
 
