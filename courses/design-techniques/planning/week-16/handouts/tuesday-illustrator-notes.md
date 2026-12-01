@@ -1,4 +1,4 @@
-# Tuesday: Illustrator Guided Tutorials and Notes
+# Getting Started w/ Illustrator
 
 **Design Techniques**
 
