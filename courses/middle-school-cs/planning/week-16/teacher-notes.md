@@ -11,7 +11,7 @@
 
 | Day | Mini lesson (5 to 10 min) | Build |
 |---|---|---|
-| **Tue** | Sim Lab and Play. Connectors: orange on the part that stays, blue on the part that moves. Motor types. The controller and Edit code | A car that drives, then drives on keys. Extra: steering (one side slower or reversed) |
+| **Tue** | Students build a car in 3D design first (box and four wheels, like the reference). Then, as a group: connectors (orange on the part that stays, blue on the part that moves), motor types, the controller and Edit code | Switch to Sim Lab, connect, drive, drive on keys. Challenge: steering, then decorate and build a better car |
 | **Wed** | **Servos:** set target position moves to an angle and holds. **Events:** on key press swings the flipper, on key release brings it back | One flipper on a servo that swings on a key and hits a ball |
 | **Thu** | **Building a table:** a tilted board, walls, a ball, two flippers on two keys. Test often with Play | The table with two working flippers |
 | **Fri** | **If statements:** a bumper checks its position in a forever loop; if the ball pushed it, kick back and flash a light (your Jet bumper example) | Add a bumper and a light. Turn in a screenshot and link |

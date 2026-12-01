@@ -6,8 +6,9 @@
 
 ## This week
 
-**Tuesday: Cars.** Build a car, connect motors to the wheels, and program it to drive. Extra
-challenge: steer it.
+**Tuesday: Cars.** Build a car in 3D design, then we go over connectors together. Connect motors to
+the wheels in Sim Lab and program it to drive. Challenge: steer it, then decorate and build a better
+car.
 
 **Wednesday: Servos and flippers.** A servo turns to a position and holds it. Build a flipper that
 swings when you press a key.
