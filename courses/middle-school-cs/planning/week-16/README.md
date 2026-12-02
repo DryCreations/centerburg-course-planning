@@ -9,4 +9,5 @@ Due dates: set your own.
 | `handouts/tuesday-cars.md` | **Post today** | Build a car in 3D design first, connectors as a group, then Sim Lab. Challenge and troubleshooting, 3 questions |
 | `slides/sim-lab-cars.pptx` | You | Today's slides, using your screenshots |
 | `slides/pinball-flippers-wed.pptx` | You | Wednesday draft: parts of a pinball table, servos, flipper code, the plan, do now |
+| `handouts/pinball-assignment.md` | **Post Wednesday** | Pinball assignment: flippers Wed, launcher Thu, obstacles and polish Fri, plus working-ahead ideas |
 | `teacher-notes.md` | You | Day-by-day mini lessons toward pinball, tips, what to send for Wednesday |
