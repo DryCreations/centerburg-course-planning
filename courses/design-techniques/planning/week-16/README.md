@@ -10,5 +10,9 @@ Illustrator this week. **InDesign is saved in `../later-indesign/`.** Due dates:
 | `handouts/logo-design-sheet.md` | **Post Wednesday** | Logo Design Sheet: 12 company prompts, Wed plan, Thu build, Fri sheet, 5 questions |
 | `slides/logo-design-sheet-wed.pptx` | You | Wednesday's slides: logo types and color review, company prompts, Shape Builder, text and shapes, the plan, do now |
 | `slides/design-sheet-exemplars.pptx` and `.pdf` | **Show or post** | Three example design sheets: combination mark (Harbor Light Books), wordmark (Kite), emblem (Maple Ridge FC) |
+| `handouts/quiz-review-guide.md` | **Post Thursday** | Review guide for Monday's quiz: vector vs raster, Illustrator tools, color, logo types, 5 practice questions |
+| `quiz-summary-illustrator-for-forms.md` | You | Monday's quiz, for the Google Forms generator |
 | `teacher-notes.md` | You | Color review, types of logos with examples, the design sheet, pairs, links |
 | `program/week-16-slides-prompt.md` | You | The week's slide, one per class |
+
+**Thursday Dec 3:** slides for every class are in one deck: `program/slides/thursday-dec-3.pptx`.

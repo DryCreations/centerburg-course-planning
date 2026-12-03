@@ -11,3 +11,5 @@ Due dates: set your own.
 | `slides/pinball-flippers-wed.pptx` | You | Wednesday draft: parts of a pinball table, servos, flipper code, the plan, do now |
 | `handouts/pinball-assignment.md` | **Post Wednesday** | Pinball assignment: flippers Wed, launcher Thu, obstacles and polish Fri, plus working-ahead ideas |
 | `teacher-notes.md` | You | Day-by-day mini lessons toward pinball, tips, what to send for Wednesday |
+
+**Thursday Dec 3:** slides for every class are in one deck: `program/slides/thursday-dec-3.pptx`.

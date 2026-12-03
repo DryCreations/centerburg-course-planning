@@ -41,3 +41,19 @@ dates are yours to set**; nothing here sets them.
   plan, and Adobe and FAA links
 - **MS CS robotics** now lives in Tinkercad Circuits (an Arduino that senses and moves a servo), with
   Sim Lab only as a bonus, since they used it a lot before
+
+---
+
+## Thursday, Dec 3: Trojan Time schedule
+
+**One deck for every class:** `program/slides/thursday-dec-3.pptx`. It opens with the bell schedule, and
+each morning class's slides show when that class ends.
+
+| Period | Time | Class | Today |
+|---|---|---|---|
+| 1st | 8:16 to 8:52 | Yearbook | Mark yesterday's deliveries in the spreadsheet, deliver the rest, then improve pages and plan photos |
+| 2nd | 8:55 to 9:31 | Design Techniques | Quiz Monday: what to study, a logo-type quick check, then build the logo. Post `handouts/quiz-review-guide.md`. Makeup presentation note |
+| 3rd and 4th | 9:34 to 10:10, 10:13 to 10:49 | Video & Sound | Check the timeline layout, then carve on the beat. Makeup presentation note |
+| Trojan Time | 10:52 to 11:17 | | Happy holidays. Shared items on the back table. Suggestions for next month on Classroom (next meeting Thu Jan 7) |
+| Afternoon | | Unmanned Aircraft Systems | Fly if the weather allows, otherwise chart review and 107ready practice |
+| Afternoon | | Middle School CS | Pinball launcher with the slider connector |

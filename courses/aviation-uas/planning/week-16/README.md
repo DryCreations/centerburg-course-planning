@@ -14,3 +14,5 @@ ODOT Module 4, then test review. **Test date: set your own.**
 | `chart-lesson-TEACHER.md` | You | Run of class and answer key with figure numbers |
 | `teacher-notes.md` | You | Day by day, which Gimkit for which module, next week's practice test |
 | `program/week-16-slides-prompt.md` | You | The week's slide, one per class |
+
+**Thursday Dec 3:** slides for every class are in one deck: `program/slides/thursday-dec-3.pptx`.

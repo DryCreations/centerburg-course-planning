@@ -13,3 +13,5 @@ own.**
 | `slides/multicam-timeline-wed.pptx` | You | Wednesday: timeline mockups (song on A1, four cameras on V1 to V4, muted camera audio), line up once, carve with the Razor, vocab |
 | `teacher-notes.md` | You | Groups, the footage link, Tuesday's run, demos, sync strategies, Adobe links |
 | `quiz-summary-for-forms.md` | You | Paste into the Google Forms quiz generator |
+
+**Thursday Dec 3:** slides for every class are in one deck: `program/slides/thursday-dec-3.pptx`.
