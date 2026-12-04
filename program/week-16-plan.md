@@ -57,3 +57,17 @@ each morning class's slides show when that class ends.
 | Trojan Time | 10:52 to 11:17 | | Happy holidays. Shared items on the back table. Suggestions for next month on Classroom (next meeting Thu Jan 7) |
 | Afternoon | | Unmanned Aircraft Systems | Fly if the weather allows, otherwise chart review and 107ready practice |
 | Afternoon | | Middle School CS | Pinball launcher with the slider connector |
+
+---
+
+## Friday, Dec 4: regular schedule
+
+**One deck for every class:** `program/slides/friday-dec-4.pptx`.
+
+| Class | Today |
+|---|---|
+| **Yearbook** | Due today: "Quarter 2 - Photos (Submission 3)" and "Quarter 2 - Check in 3." Mark deliveries, then keep improving pages |
+| **Design Techniques** | The three exemplars, then build the design sheet. Quiz Monday, design sheet due Monday after the quiz. Makeup presentation note |
+| **Video & Sound** | Carve through the whole song, then match color with Lumetri's Comparison View and Apply Match. Makeup presentation note |
+| **Unmanned Aircraft Systems** | The rest of the chart review (airports onward, included in this deck), then 107ready practice with screenshots into the Google Doc |
+| **Middle School CS** | Pinball obstacles, a bumper with forever and if, polish, and turn in a screenshot and link |

@@ -16,3 +16,5 @@ ODOT Module 4, then test review. **Test date: set your own.**
 | `program/week-16-slides-prompt.md` | You | The week's slide, one per class |
 
 **Thursday Dec 3:** slides for every class are in one deck: `program/slides/thursday-dec-3.pptx`.
+
+**Friday Dec 4:** slides for every class are in one deck: `program/slides/friday-dec-4.pptx`.

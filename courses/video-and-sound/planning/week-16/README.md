@@ -15,3 +15,5 @@ own.**
 | `quiz-summary-for-forms.md` | You | Paste into the Google Forms quiz generator |
 
 **Thursday Dec 3:** slides for every class are in one deck: `program/slides/thursday-dec-3.pptx`.
+
+**Friday Dec 4:** slides for every class are in one deck: `program/slides/friday-dec-4.pptx`.
