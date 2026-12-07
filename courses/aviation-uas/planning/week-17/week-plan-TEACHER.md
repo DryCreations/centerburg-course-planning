@@ -4,13 +4,13 @@
 
 | Day | What | Standards |
 |---|---|---|
-| **Mon** | **Targeted review with the supplement.** What we are missing, a supplement tour and Legend 1 hunt, four board questions in groups, two practice slides together, then a choice board by each student's misses | 7.1.9, 7.11.8, 7.5.2 |
+| **Mon** | **Targeted review with the supplement.** Legend 1 bell ringer, what we are missing, four board questions in groups, practice together, then problems on their own from figures they find | 7.1.9, 7.11.8, 7.5.2 |
 | **Tue** | **The tricky non-chart topics:** METARs, density altitude, load factor, the rules people mix up, decision making | 7.11.4, 7.11.11, 7.9.4 |
 | **Wed** | **Plan a waypoint mission** indoors, so Thursday is all flying | 7.11.7, 7.11.5, 7.11.14 |
 | **Thu** | **Fly the waypoint missions** outside. Two Mavic 3 Classics, two teams | 7.11.18, 7.12.2, 7.12.3 |
 | **Fri** | **Practice test** (`quiz.md`, 20 questions), then update miss lists | Mixed |
 
-Files: today's slides are in `program/slides/monday-dec-7.pptx`. Chart crops from the students' screenshots
+Files: Monday's UAS slides are `slides/uas-monday-dec-7.pptx` (UAS only). Chart crops from the students' screenshots
 are in `slides/images/`. Student worksheets: `handouts/finding-it-in-the-supplement.md` (Monday) and
 `handouts/waypoint-mission-plan.md` (Wednesday).
 
@@ -38,23 +38,20 @@ Class C, which are the same kind of read-the-number question.
 
 ## Monday: targeted review with the supplement
 
-**Run of class (about 50 minutes).** Every slide has speaker notes with what to say.
+**Slides:** `slides/uas-monday-dec-7.pptx`, UAS only. **Assignment:** `handouts/finding-it-in-the-supplement.md`
+(20 questions, follows the slides in order). Speaker notes on the slides say what to explain.
 
 | Part | Slides | Time | How |
 |---|---|---|---|
-| What we are missing | Where We Are Losing Points | 2 min | The list from their docs, plus the parts of the test not practiced yet. Ask: which is on your miss list? |
-| Supplement tour | Your Testing Supplement, Legend 1 Has 8 Boxes | 3 min | Everyone has the supplement open. Contents on page v, Legend 1 on 1-1 |
-| Legend 1 hunt | Group Hunt, then Answers | 8 min | Groups write the box and the exact words. Cold-call a group per item |
-| Board questions | 4 questions, each with an answer slide | 15 min | Groups get 3 minutes. Call on a group to share the answer, where they found it, and why the others are wrong. Then the answer slide |
-| Practice together | Practice Together 1 and 2, Answers | 5 min | Figure 26, whole class |
-| Choice board | Choice Board, Do Now | Rest | At least 2 squares, one from their biggest miss area. Last 3 minutes: one share per group |
+| Bell ringer | Slide 1, then Answers | 5 min | Supplement open to Legend 1. Four quick questions answered from Legend 1 only |
+| What we are missing | Where We Are Losing Points, Your Testing Supplement | 4 min | The list from their docs. Contents on page v |
+| Legend 1 boxes | Legend 1: The Color-Coded Boxes | 3 min | Boxes 2, 3, and 8 answer most test questions. The top line: blue = tower |
+| Board questions | 4 questions, each with an answer slide | 15 min | Groups get 3 minutes. Call on a group to share the answer, where they found it, and why the others are wrong |
+| Practice together | 3 questions, 3 answers, then again | 8 min | Figure 26, supplement open, not just the slide |
+| On your own | On Your Own 1 and 2, then two answer slides | Rest | No screenshots: they find the figure by page number. Show the answer slides near the end |
 
-**Board questions:** 1 MTR (VR1709), 2 Prohibited area (P-40), 3 Class E floor, 4 Airport data dash. The
-other misses (IR286, Class B numbers, MEF, RP) are in choice board squares 1 to 3.
-
-**What is not in Legend 1** (say this out loud, it is the point of question 10): the MTR digit rule, what the
-MEF means, how to read Class B and C numbers, and who to ask for Prohibited and Restricted areas. Those
-have to be memorized.
+**What is not in Legend 1** (say it out loud): the MTR digit rule, what the MEF means, how to read Class B
+and C numbers, and who to ask for Prohibited and Restricted areas. Those have to be memorized.
 
 **Supplement map** (the full FAA-CT-8080-2H, Sport, Recreational, Remote, and Private Pilot): Legend 1 on
 1-1. Legends 2 to 19 (Chart Supplement) on 1-2 to 1-19. Figure 2 load factor 2-2. Figure 8 density altitude
@@ -65,54 +62,33 @@ Supplement 2-28. More sectionals: 59, 69 to 71, 74 to 76, 78, 80. More Chart Sup
 
 | # | Answer |
 |---|---|
-| 1 | Box 2, bottom: "When information is lacking, the respective character is replaced by a dash." Lighting codes refer to runway edge lights |
-| 2 | Box 2, top: "Runways with Right Traffic Patterns (public use)" |
-| 3 | Box 3: "Class E Airspace with floor 700 ft. above surface" (magenta shading) |
-| 4 | Box 3: "IR211, MTR - Military Training Route" |
-| 5 | Box 3: "Alert Area and MOA - Military Operations Area" |
-| 6 | Box 8: "(1149) Height above ground." 2049 is the top in MSL |
-| 7 | Box 3: "Ceiling of Class D Airspace in hundreds of feet," the [40] box |
-| 8 | The top line: "Airports having control towers are shown in blue, all others in magenta" |
-| 9 | Box 4: "Unmanned Aircraft Activity" |
-| 10 | Any of: MTR digits, MEF, Class B numbers, who to ask for P or R areas |
-| 11 | IFR. Three digits, so at least one segment above 1,500 ft AGL |
-| 12 | Only with permission from the using agency |
-| 13 | No. MOAs need no permission. Use caution |
-| 14 | No. It excludes 1,500 ft AGL and below |
-| 15 | 700 ft AGL: inside the magenta shading around Cooperstown |
-| 16 | 1,200 ft AGL: no shading |
-| 17 | Class B from 4,000 ft MSL to 11,000 ft MSL. MSL |
-| 18 | No. Class B goes to the surface there, so you need authorization (LAANC) |
-| 19 | The MEF: highest terrain or obstacle in that grid square plus an allowance, 7,400 ft MSL |
-| 20 | Dash: no runway lights. 27: longest runway 2,700 ft. 1555: elevation in MSL |
-| 21 | 2,227 ft MSL elevation. *L: lighting limitations, see the Chart Supplement. 53: 5,300 ft runway. 122.8: CTAF |
-| 22 | Right traffic pattern for Runway 17 |
-| 23 | Minot: blue, so it has a tower (CT 118.2). Jamestown: magenta, no tower, CTAF 123.0 |
-| 24 | 318 ft AGL (top at 1,924 ft MSL) |
-| 25 | 2,320 ft (MSL) |
-| 26 | 122.8 (CTAF/UNICOM) |
-| 27 | Runway 01 ("Rgt tfc") |
-| 28 | 7,400 ft (H7400X100) |
-| 29 | Migratory birds on and near the airport, October to November |
-| 30 | Elevation 2320, CTAF 122.8, AWOS-3 135.075, and 74 = the 7,400 ft runway. (The chart shows RP 2 and the supplement says Runway 01 right traffic: the chart excerpt is an older edition. Good discussion point: the Chart Supplement has the details) |
-| 31 | From 110 degrees at 12 knots, gusting to 18 |
-| 32 | 1 1/2 statute miles, overcast at 700 ft. No: Part 107 needs 3 statute miles visibility |
-| 33 | Fog. Visibility 1/2 statute mile |
-| 34 | No. Scattered layers (SCT007, SCT250) are not a ceiling. Only broken or overcast are |
-| 35 | From the 12th at 1800Z to the 13th at 2400Z |
-| 36 | From 330 degrees at 15 knots, gusting to 20 |
-| 37 | 2.0 G |
-| 38 | 10 lb (5 lb times 2) |
-| 39 | -165 ft |
-| 40 | 1,112 ft (1,000 + 112) |
-| 41 | Up. Performance gets worse: less lift, weaker props |
+| 1 | Blue. The top line of Legend 1: blue = tower, magenta = no tower |
+| 2 | Longest runway in hundreds of feet: 7,200 ft. Box 2 |
+| 3 | (1149), the number in parentheses. 2049 is the top in MSL. Box 8 |
+| 4 | Alert Area or MOA. Box 3 |
+| 5 | B. Four digits: no segment above 1,500 ft AGL. Legend 1 box 3 shows the symbol, not the rule |
+| 6 | B. Only with permission from the using agency. Box 3 shows the border, not who to ask |
+| 7 | B. 1,200 ft AGL. Box 3: "Class E Airspace exists at 1200' AGL unless otherwise designated" |
+| 8 | C. No runway edge lights. Box 2: "the respective character is replaced by a dash" |
+| 9 | IFR. Three digits, so at least one segment above 1,500 ft AGL |
+| 10 | Only with permission from the using agency |
+| 11 | 318 ft AGL (top at 1,924 ft MSL) |
+| 12 | 700 ft AGL: inside the magenta shading around Cooperstown |
+| 13 | 1,200 ft AGL: no shading |
+| 14 | Dash: no runway lights. 27: longest runway 2,700 ft. 1555: elevation in MSL |
+| 15 | Yes: blue, CT 118.2. Class D top [42] = 4,200 ft MSL |
+| 16 | 2,227 ft MSL elevation. *L: lighting limits, see the Chart Supplement. 53: 5,300 ft runway. 122.8: CTAF. RP 7: right traffic on Runway 7 |
+| 17 | No permission needed for a MOA. No: it excludes 1,500 ft AGL and below |
+| 18 | Class B from 4,000 ft to 11,000 ft MSL. MSL |
+| 19 | 2,320 ft. CTAF 122.8. Runway 01 ("Rgt tfc") |
+| 20 | 1 1/2 statute miles, overcast at 700 ft. No: Part 107 needs 3 statute miles visibility |
 
 ## Tuesday: the tricky non-chart topics
 
 Open with two Monday questions from memory (no slides, no notes), then one short block per topic. **Same
 routine as Monday: supplement open.** The METAR, density altitude, and load factor questions on the test
 point to figures in the supplement too, so groups find the figure first. Figures: 12 (METAR, 2-12), 15 (TAF, 2-15),
-8 (density altitude, 2-8), 2 (load factor, 2-2). Choice board squares 5 and 6 already started these. Each
+8 (density altitude, 2-8), 2 (load factor, 2-2). Monday's problem 20 started METARs. Each
 block: one example, one practice question, then the rule goes on the miss list.
 
 1. **METARs.** Times are Zulu. Wind `27015G25KT` = from 270 at 15 knots, gusts 25. Visibility in statute

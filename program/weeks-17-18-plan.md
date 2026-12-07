@@ -54,7 +54,7 @@ docs, a chart of the day, or a short Gimkit. Then the day's activity.
 
 | Day | What |
 |---|---|
-| **Mon Dec 7** | **Targeted review with the supplement:** what we are missing, Legend 1 hunt, four board questions in groups, choice board by each student's misses |
+| **Mon Dec 7** | **Targeted review with the supplement:** Legend 1 bell ringer, four board questions in groups, practice together, problems on their own. Slides: `week-17/slides/uas-monday-dec-7.pptx` |
 | **Tue** | **Tricky non-chart topics:** METARs, density altitude, load factor, mixed-up rules, decision making |
 | **Wed** | **Plan a waypoint mission** (`handouts/waypoint-mission-plan.md`), indoors |
 | **Thu** | **Fly the waypoint missions** on the two Mavic 3 Classics. Rain plan: build routes in DJI Fly, props off |
@@ -113,4 +113,5 @@ names checked, photos planned.
 
 ## Today, Mon Dec 7
 
-One deck for every class: `program/slides/monday-dec-7.pptx`.
+One deck for Yearbook, DT, V&S, and MS CS: `program/slides/monday-dec-7.pptx`. UAS has its own:
+`courses/aviation-uas/planning/week-17/slides/uas-monday-dec-7.pptx`.
