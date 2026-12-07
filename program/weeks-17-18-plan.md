@@ -7,8 +7,8 @@ hold the weekly outlines until the dates are firm.
 |---|---|---|
 | **Design Techniques** | Quiz Monday. Pen tool. Brand in use: business card and social post | Finish brand pieces, critique, catch up |
 | **Video & Sound** | Finish the multicam video by Wednesday. Start the lip sync video: song approval and plan. Quiz Friday (may move) | Record footage. Start editing |
-| **Unmanned Aircraft Systems** | Study skills and most-missed review. GIS with Google Earth and My Maps | Map Our Campus project, practice tests |
-| **Middle School CS** | Project 1: Marble Run | Project 2: Claw Machine |
+| **Unmanned Aircraft Systems** | Missed-question review, tricky topics, waypoint flying Thursday, practice test Friday | GIS: Map Our Campus, practice tests |
+| **Middle School CS** | Sim Lab Toolbox: Chain Reaction Machine, quiz Friday | Design Your Own Game, due Fri Dec 18 |
 | **Yearbook** | Fall spreads due Friday | Winter spreads, final edit, last photos, last check-in |
 
 ---
@@ -47,19 +47,21 @@ Design sheet due after the quiz.
 
 ## Unmanned Aircraft Systems
 
+**Week 17 details:** `courses/aviation-uas/planning/week-17/week-plan-TEACHER.md`. GIS moves to week 18.
+
 **Every class opens with 10 to 15 minutes of review:** a most-missed question from Friday's screenshot
 docs, a chart of the day, or a short Gimkit. Then the day's activity.
 
 | Day | What |
 |---|---|
-| **Mon Dec 7** | **Study skills, explicitly:** retrieval practice, spacing, the miss list, test-day habits. Go over Friday's most-missed questions |
-| **Tue** | **GIS intro** (7.10.1 to 7.10.3): what GIS and remote sensing are. Tour Google Earth on the web: layers, search, measuring distance, elevation |
-| **Wed** | **Map Our Campus, part 1:** Google My Maps. Layers for takeoff and landing zones and obstacles with heights measured in Google Earth (7.10.4, 7.10.5) |
-| **Thu** | Part 2: people areas, power lines, roads, and the airspace from the sectional. Is our campus Class G? |
-| **Fri** | 20-question timed practice test, then update miss lists |
-| **Mon Dec 14** | **GIS concepts:** map scale and projections, vector vs raster data, elevation models (7.10.4 to 7.10.6) |
-| **Tue** | GPS accuracy: a phone GPS check outside (weather allowing) against the map (7.10.9, 7.10.10) |
-| **Wed** | Finish the map and a one-page mission plan built on it |
+| **Mon Dec 7** | **Missed-question review:** the 9 most-missed chart questions from Friday's docs, then 107ready |
+| **Tue** | **Tricky non-chart topics:** METARs, density altitude, load factor, mixed-up rules, decision making |
+| **Wed** | **Plan a waypoint mission** (`handouts/waypoint-mission-plan.md`), indoors |
+| **Thu** | **Fly the waypoint missions** on the two Mavic 3 Classics. Rain plan: build routes in DJI Fly, props off |
+| **Fri** | **Practice test** (`week-17/quiz.md`), then update miss lists |
+| **Mon Dec 14** | **GIS intro** (7.10.1 to 7.10.3): what GIS and remote sensing are. Tour Google Earth on the web: layers, measuring, elevation |
+| **Tue** | **Map Our Campus** in Google My Maps: takeoff zones, obstacles with heights (reuse Wednesday's waypoint plan), the airspace (7.10.4, 7.10.5) |
+| **Wed** | Finish the map. GIS concepts: vector vs raster data, elevation models (7.10.4 to 7.10.6) |
 | **Thu** | Share maps: two-minute walkthroughs (1.2.2) |
 | **Fri** | Practice test and review before break |
 
@@ -70,31 +72,32 @@ professional GIS later.
 
 ## Middle School CS
 
-**The end goal:** design their own game in January. These two projects build the skills first.
+**This week: learn every Sim Lab part. Next week: design their own game, due Fri Dec 18.** The marble run
+and claw machine are dropped.
 
-### Week 17: Marble Run
+### Week 17: Sim Lab Toolbox, the Chain Reaction Machine
 
-A marble travels from the top of a run to a cup, through moving parts the student builds and codes.
+One small project: a ball sets off a chain of steps, each using a different part. Handout:
+`courses/middle-school-cs/planning/week-17/handouts/chain-reaction-machine.md`.
 
-| Day | Skill | Build |
+| Day | Parts | Build |
 |---|---|---|
-| **Mon Dec 7** | Gravity and ramps | A ramp path from the top to a cup. Pinball turned in if not done |
-| **Tue** | Continuous motors | A spinning wheel or paddle the marble passes |
-| **Wed** | Servos and timing | A gate that opens after a wait, with code |
-| **Thu** | Sequencing | Two moving parts that work in order: the marble triggers the next step |
-| **Fri** | Testing and polish | Five runs in a row without getting stuck. Turn in |
+| **Mon Dec 7** | Axle and pivot connectors | Ramp, paddle wheel on a continuous motor, pendulum |
+| **Tue** | Slider connector and tracer | A pusher or elevator. Trace the ball's path |
+| **Wed** | Controller and field sensor | A sensor that starts a motor when the ball arrives |
+| **Thu** | IMU sensor | Something that reacts when a part tips. Finish: 5 steps |
+| **Fri** | **Quiz** (`week-17/quiz.md`) | Show your machine. Turn in |
 
-### Week 18: Claw Machine
+### Week 18: Design Your Own Game
 
-A key-controlled arm that picks up a prize and drops it in a chute.
+Handout: `courses/middle-school-cs/planning/week-18/handouts/design-your-own-game.md`.
 
-| Day | Skill | Build |
-|---|---|---|
-| **Mon Dec 14** | Two servos on keys | An arm that turns left and right and lifts up and down |
-| **Tue** | Grabbing | A gripper (servo or slider) that closes on a prize |
-| **Wed** | Game rules | A prize area, a chute, and a goal: three prizes in one minute |
-| **Thu** | Playtesting | Swap with a partner. Fix what confused them |
-| **Fri** | Turn in | Plus a preview: in January you design your own game |
+| Day | What |
+|---|---|
+| **Mon Dec 14** | Plan: goal, win and lose, controls, parts, a paper sketch you approve |
+| **Tue to Wed** | Build: the board, the player controls, then the code |
+| **Thu** | Playtest with a partner, then make one change |
+| **Fri Dec 18** | Finish, play each other's games, turn in |
 
 ## Yearbook
 
