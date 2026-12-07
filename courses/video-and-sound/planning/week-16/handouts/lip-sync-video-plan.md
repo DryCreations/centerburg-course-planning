@@ -30,8 +30,8 @@ Groups of 2 to 4, as assigned. On shoot days, everyone has a job:
 
 **Song (1.3.8)**
 
-1. Pick a school-appropriate song, clean version. We are using it for class only, so it is not posted
-   online
+1. Pick a school-appropriate song, clean version. **Submit it for approval before you plan.** We use
+   it for class only, so it is not posted online
 
 **1.** What song, and why does it work for a video?
 
@@ -63,6 +63,9 @@ Groups of 2 to 4, as assigned. On shoot days, everyone has a job:
 
 ## On shoot day
 
+- **You only need footage.** The song is your soundtrack, so you do not need the mics. The camera's
+  own sound is just for syncing
+- **Record in class, or sign out a camera to record at home.** Ask me about sign-out
 - **Play the song out loud for every take.** That is your sync sound
 - **Clap once at the start of every take,** in view of both cameras
 - **Shoot the whole song** at least twice from each angle, so you have choices in the edit
@@ -71,5 +74,5 @@ Groups of 2 to 4, as assigned. On shoot days, everyone has a job:
 
 ## Graded on
 
-A complete plan before the first shoot: song, concept, storyboard, shot list, gear, locations, and
-schedule. Every group member's name on it, with their job.
+An approved song, and a complete plan before the first shoot: concept, storyboard, shot list, gear,
+locations, and schedule. Every group member's name on it, with their job.
