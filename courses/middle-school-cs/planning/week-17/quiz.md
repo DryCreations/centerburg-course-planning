@@ -91,7 +91,7 @@ the parts actually do in Sim Lab and adjust the wording if needed.
 - A. Add a tracer
 - B. Make the ramp bigger
 - C. Add a motor to it
-- D. Lock the ramp
+- D. Make the ramp static
 
 ---
 

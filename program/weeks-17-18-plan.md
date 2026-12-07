@@ -8,7 +8,7 @@ hold the weekly outlines until the dates are firm.
 | **Design Techniques** | Quiz Monday. Pen tool. Brand in use: business card and social post | Finish brand pieces, critique, catch up |
 | **Video & Sound** | Finish the multicam video by Wednesday. Start the lip sync video: song approval and plan. Quiz Friday (may move) | Record footage. Start editing |
 | **Unmanned Aircraft Systems** | Missed-question review, tricky topics, waypoint flying Thursday, practice test Friday | GIS: Map Our Campus, practice tests |
-| **Middle School CS** | Sim Lab Toolbox: Chain Reaction Machine, quiz Friday | Design Your Own Game, due Fri Dec 18 |
+| **Middle School CS** | Marble Contraption using every Sim Lab part, quiz Friday | Design Your Own Game, due Fri Dec 18 |
 | **Yearbook** | Fall spreads due Friday | Winter spreads, final edit, last photos, last check-in |
 
 ---
@@ -54,7 +54,7 @@ docs, a chart of the day, or a short Gimkit. Then the day's activity.
 
 | Day | What |
 |---|---|
-| **Mon Dec 7** | **Missed-question review:** the 9 most-missed chart questions from Friday's docs, then 107ready |
+| **Mon Dec 7** | **Targeted review with the supplement:** what we are missing, Legend 1 hunt, four board questions in groups, choice board by each student's misses |
 | **Tue** | **Tricky non-chart topics:** METARs, density altitude, load factor, mixed-up rules, decision making |
 | **Wed** | **Plan a waypoint mission** (`handouts/waypoint-mission-plan.md`), indoors |
 | **Thu** | **Fly the waypoint missions** on the two Mavic 3 Classics. Rain plan: build routes in DJI Fly, props off |
@@ -75,16 +75,17 @@ professional GIS later.
 **This week: learn every Sim Lab part. Next week: design their own game, due Fri Dec 18.** The marble run
 and claw machine are dropped.
 
-### Week 17: Sim Lab Toolbox, the Chain Reaction Machine
+### Week 17: Marble Contraption
 
-One small project: a ball sets off a chain of steps, each using a different part. Handout:
-`courses/middle-school-cs/planning/week-17/handouts/chain-reaction-machine.md`.
+One small project: a marble sets off a chain of steps, each using a different part. Axle and slider were
+already taught, so they are review. Static vs dynamic is the first skill. Handout:
+`courses/middle-school-cs/planning/week-17/handouts/marble-contraption.md`.
 
 | Day | Parts | Build |
 |---|---|---|
-| **Mon Dec 7** | Axle and pivot connectors | Ramp, paddle wheel on a continuous motor, pendulum |
-| **Tue** | Slider connector and tracer | A pusher or elevator. Trace the ball's path |
-| **Wed** | Controller and field sensor | A sensor that starts a motor when the ball arrives |
+| **Mon Dec 7** | Static vs dynamic. Axle and slider (review) | Static ramps and cup, dynamic marble, a paddle and a pusher |
+| **Tue** | Pivot connector | A swinging gate or seesaw |
+| **Wed** | Tracer and field sensor | Trace the marble's path. A sensor that starts a motor when the marble arrives |
 | **Thu** | IMU sensor | Something that reacts when a part tips. Finish: 5 steps |
 | **Fri** | **Quiz** (`week-17/quiz.md`) | Show your machine. Turn in |
 
