@@ -1,6 +1,6 @@
 # Design Techniques Quiz: Illustrator, Color, and Logos
 
-**Teacher-only file.** 20 multiple-choice questions, 1 point each. For Google Forms: copy each question
+**Teacher-only file.** 21 multiple-choice questions, 1 point each. For Google Forms: copy each question
 and its four options. Where a question says **Image**, drag that file from `quiz-images/` into the
 question. The answer key is at the bottom.
 
@@ -109,10 +109,10 @@ first?
 
 **Image:** `quiz-images/q14-logo.png`
 
-- A. Emblem
-- B. Wordmark
-- C. Mascot
-- D. Pictorial
+- A. Lettermark
+- B. Emblem
+- C. Wordmark
+- D. Combination
 
 **15.** The FedEx logo hides an arrow in the space between the E and the x. What is that design idea
 called?
@@ -128,63 +128,70 @@ called?
 
 **Image:** `quiz-images/q16-logo.png`
 
-- A. Abstract
-- B. Emblem
-- C. Lettermark
+- A. Lettermark
+- B. Wordmark
+- C. Abstract
 - D. Combination
 
 **17.** What type of logo is this?
 
 **Image:** `quiz-images/q17-logo.png`
 
-- A. Wordmark
-- B. Pictorial
-- C. Lettermark
-- D. Emblem
+- A. Abstract
+- B. Combination
+- C. Emblem
+- D. Pictorial
 
 **18.** What type of logo is this?
 
 **Image:** `quiz-images/q18-logo.png`
 
-- A. Mascot
-- B. Lettermark
-- C. Pictorial
-- D. Abstract
+- A. Pictorial
+- B. Abstract
+- C. Lettermark
+- D. Mascot
 
 **19.** What type of logo is this?
 
 **Image:** `quiz-images/q19-logo.png`
 
-- A. Combination
-- B. Wordmark
-- C. Abstract
-- D. Mascot
+- A. Wordmark
+- B. Emblem
+- C. Combination
+- D. Pictorial
 
 **20.** What type of logo is this?
 
 **Image:** `quiz-images/q20-logo.png`
 
-- A. Wordmark
-- B. Abstract
-- C. Emblem
-- D. Lettermark
+- A. Combination
+- B. Wordmark
+- C. Mascot
+- D. Emblem
+
+**21.** What type of logo is this?
+
+**Image:** `quiz-images/q21-logo.png`
+
+- A. Mascot
+- B. Pictorial
+- C. Abstract
+- D. Emblem
 
 ---
 
 ## Answer key
 
-| Q | Answer | Q | Answer |
-|---|---|---|---|
-| 1 | B | 11 | B |
-| 2 | C | 12 | C |
-| 3 | B | 13 | D |
-| 4 | C | 14 | B |
-| 5 | A | 15 | A |
-| 6 | D | 16 | C |
-| 7 | B | 17 | B |
-| 8 | C | 18 | D |
-| 9 | A | 19 | A |
-| 10 | B | 20 | C |
+| Q | Answer | Q | Answer | Q | Answer |
+|---|---|---|---|---|---|
+| 1 | B | 8 | C | 15 | A |
+| 2 | C | 9 | A | 16 | A |
+| 3 | B | 10 | B | 17 | D |
+| 4 | C | 11 | B | 18 | B |
+| 5 | A | 12 | C | 19 | C |
+| 6 | D | 13 | D | 20 | D |
+| 7 | B | 14 | C | 21 | A |
 
-**Answer spread:** A 4, B 7, C 6, D 3. **Image questions:** 1, 5, 11, 14 to 20. Questions 14, 19, and 20
-use made-up logos from our exemplar design sheets (Kite, Harbor Light Books, Maple Ridge FC).
+**Answer spread:** A 5, B 6, C 6, D 4. **Image questions:** 1, 5, 11, 14 to 21. The logos for 14 and 16 to 21
+are made up for this quiz (lumen, RH, a pine tree, overlapping arcs, Daybreak Coffee, Riverside Rowing Club,
+a fox), so none of them repeat the examples from the slides. Each logo type appears once.
