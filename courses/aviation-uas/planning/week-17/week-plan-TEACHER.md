@@ -4,14 +4,15 @@
 
 | Day | What | Standards |
 |---|---|---|
-| **Mon** | **Missed-question review.** 9 chart questions from Friday's docs, then 107ready chart practice | 7.1.9, 7.11.8, 7.5.2 |
+| **Mon** | **Supplement tour and missed-question review.** Groups hunt through Legend 1, then the 9 most-missed chart questions with where each lives in the supplement, then practice on Figures 20 to 26 | 7.1.9, 7.11.8, 7.5.2 |
 | **Tue** | **The tricky non-chart topics:** METARs, density altitude, load factor, the rules people mix up, decision making | 7.11.4, 7.11.11, 7.9.4 |
 | **Wed** | **Plan a waypoint mission** indoors, so Thursday is all flying | 7.11.7, 7.11.5, 7.11.14 |
 | **Thu** | **Fly the waypoint missions** outside. Two Mavic 3 Classics, two teams | 7.11.18, 7.12.2, 7.12.3 |
 | **Fri** | **Practice test** (`quiz.md`, 20 questions), then update miss lists | Mixed |
 
 Files: today's slides are in `program/slides/monday-dec-7.pptx`. Chart crops from the students' screenshots
-are in `slides/images/`. Student worksheet: `handouts/waypoint-mission-plan.md`.
+are in `slides/images/`. Student worksheets: `handouts/finding-it-in-the-supplement.md` (Monday) and
+`handouts/waypoint-mission-plan.md` (Wednesday).
 
 ---
 
@@ -35,9 +36,51 @@ Class C, which are the same kind of read-the-number question.
 
 ---
 
+## Monday: the supplement, and the answer key
+
+**Start of class:** everyone opens the testing supplement. Groups of 2 or 3 work through
+`handouts/finding-it-in-the-supplement.md` alongside the slides: the Legend 1 hunt (8 minutes), then the
+missed questions, then Parts 2 and 3 on the supplement's own figures. The slides have every screenshot.
+
+**What is not in Legend 1** (say this out loud, it is the point of question 10): the MTR digit rule, what the
+MEF means, how to read Class B and C numbers, and who to ask for Prohibited and Restricted areas. Those
+have to be memorized.
+
+| # | Answer |
+|---|---|
+| 1 | Box 2, bottom: "When information is lacking, the respective character is replaced by a dash." Lighting codes refer to runway edge lights |
+| 2 | Box 2, top: "Runways with Right Traffic Patterns (public use)" |
+| 3 | Box 3: "Class E Airspace with floor 700 ft. above surface" (magenta shading) |
+| 4 | Box 3: "IR211, MTR - Military Training Route" |
+| 5 | Box 3: "Alert Area and MOA - Military Operations Area" |
+| 6 | Box 8: "(1149) Height above ground." 2049 is the top in MSL |
+| 7 | Box 3: "Ceiling of Class D Airspace in hundreds of feet," the [40] box |
+| 8 | The top line: "Airports having control towers are shown in blue, all others in magenta" |
+| 9 | Box 4: "Unmanned Aircraft Activity" |
+| 10 | Any of: MTR digits, MEF, Class B numbers, who to ask for P or R areas |
+| 11 | IFR. Three digits, so at least one segment above 1,500 ft AGL |
+| 12 | Only with permission from the using agency |
+| 13 | 318 ft AGL (top at 1,924 ft MSL) |
+| 14 | 700 ft AGL: inside the magenta shading around Cooperstown |
+| 15 | 1,200 ft AGL: no shading |
+| 16 | Dash: no runway lights. 27: longest runway 2,700 ft. 1555: elevation in MSL |
+| 17 | No. MOAs need no permission. Use caution |
+| 18 | No. It excludes 1,500 ft AGL and below |
+| 19 | Right traffic pattern for Runway 17 |
+| 20 | Class B from 4,000 ft MSL to 11,000 ft MSL |
+| 21 | The MEF: highest terrain or obstacle in that grid square plus an allowance, 7,400 ft MSL |
+| 22 | 2,227 ft MSL elevation. *L: lighting limitations, see the Chart Supplement. 53: 5,300 ft runway. 122.8: CTAF |
+| 23 | Minot: blue, so it has a tower (CT 118.2). Jamestown: magenta, no tower, CTAF 123.0 |
+
+The slides also ask (Practice 4) about 110 over SFC near Figure 25 area 6: Class B to the surface, so a
+drone needs authorization, and the [30] dashed box: top of Class D at 3,000 ft MSL.
+
 ## Tuesday: the tricky non-chart topics
 
-Open with two Monday questions from memory (no slides, no notes), then one short block per topic. Each
+Open with two Monday questions from memory (no slides, no notes), then one short block per topic. **Same
+routine as Monday: supplement open.** The METAR, density altitude, and load factor questions on the test
+point to figures in the supplement too, so groups find the figure first. Check those figure numbers in your
+copy: only Legend 1 and Figures 20 to 26 were available when this was written. Each
 block: one example, one practice question, then the rule goes on the miss list.
 
 1. **METARs.** Times are Zulu. Wind `27015G25KT` = from 270 at 15 knots, gusts 25. Visibility in statute
