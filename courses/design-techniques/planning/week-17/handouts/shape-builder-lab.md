@@ -14,8 +14,8 @@
 
 1. New document, 1000 x 1000 px. File > Place the picture
 2. Set its opacity to 50%, then lock it (Ctrl+2, Cmd+2 on Mac)
-3. Draw shapes on top of the picture so each edge sits on a curve in the picture: Ellipse (L), Rectangle
-   (M), Rounded Rectangle, Polygon, Star. No fill, a bright stroke
+3. Draw shapes on top of the picture so each edge sits on a curve in the picture. Mostly circles and
+   ellipses (L), plus rectangles (M) and triangles. No fill, a bright stroke
 4. Select all your shapes. Shape Builder (Shift+M): drag across pieces to merge them
 5. Hold Alt (Option on Mac) and click pieces to delete them
 6. Fill it, remove the stroke, hide the picture
@@ -31,10 +31,10 @@ Pick an animal from the Photos folder, or find your own photo and check with me 
 trace it with basic shapes: lay each shape on the photo so its edge matches a curve of the animal (an ear,
 the head, a leg). Then merge and cut.
 
-- About 8 to 15 shapes
-- A small palette: one dark color, one accent, plus white
+- Mostly circles. Big circles that run off the page are fine: Shape Builder deletes the extra
+- One color plus white
 - Separate parts with gaps, not outlines: copy a shape, make it a little bigger, and cut it away
-- Leave out details like wrinkles and fur. You can add a few things for design, like a branch to stand on
+- Leave out details like wrinkles and fur. Keep the angles that give it character, like the eyes
 
 ## Notes (7.4.4, 7.4.8, 7.4.5)
 

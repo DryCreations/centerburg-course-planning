@@ -9,7 +9,7 @@ hold the weekly outlines until the dates are firm.
 | **Video & Sound** | Finish the multicam video by Wednesday. Start the lip sync video: song approval and plan. Quiz Friday (may move) | Record footage. Start editing |
 | **Unmanned Aircraft Systems** | Missed-question review, tricky topics, waypoint flying Thursday, practice test Friday | GIS: Map Our Campus, practice tests |
 | **Middle School CS** | Marble Contraption using every Sim Lab part, quiz Friday | Design Your Own Game, due Fri Dec 18 |
-| **Yearbook** | Fall spreads due Friday | Winter spreads, final edit, last photos, last check-in |
+| **Yearbook** | Keep building winter spreads and the final edit | Wed Dec 16: Final Edit, Photos (Submission 4), Winter Spread (Draft). Fri Dec 18: Photo Quality, Check in 4 |
 
 ---
 
@@ -105,9 +105,11 @@ Handout: `courses/middle-school-cs/planning/week-18/handouts/design-your-own-gam
 Work from the posted assignments. Keep improving pages: same look within each season, captions and
 names checked, photos planned.
 
-- **Fri Dec 11:** fall spreads and theme on fall spreads
-- **Wed Dec 16:** winter spreads, final edit, photo quality (best 10), last assigned shoot
-- **Fri Dec 18:** last check-in
+Due dates on Classroom:
+
+- **Wed Dec 16:** Quarter 2 - Final Edit (Craft), Quarter 2 - Photos (Submission 4) (Coverage), Quarter 2 -
+  Winter Spread (Draft) (Production and Design)
+- **Fri Dec 18:** Quarter 2 - Photo Quality (Craft), Quarter 2 - Check in 4 (Staff Contribution)
 
 ---
 
