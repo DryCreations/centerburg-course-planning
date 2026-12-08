@@ -31,9 +31,10 @@ Pick an animal from the Photos folder, or find your own photo and check with me 
 trace it with basic shapes: lay each shape on the photo so its edge matches a curve of the animal (an ear,
 the head, a leg). Then merge and cut.
 
-- About 5 to 12 shapes
-- 1 or 2 colors
-- Leave out details like wrinkles and fur. Keep only what makes the animal recognizable
+- About 8 to 15 shapes
+- A small palette: one dark color, one accent, plus white
+- Separate parts with gaps, not outlines: copy a shape, make it a little bigger, and cut it away
+- Leave out details like wrinkles and fur. You can add a few things for design, like a branch to stand on
 
 ## Notes (7.4.4, 7.4.8, 7.4.5)
 
