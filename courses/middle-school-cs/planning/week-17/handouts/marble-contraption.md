@@ -29,9 +29,18 @@ Press Play and your ramp falls? It is dynamic. Make it static.
 
 ## Tuesday: Pivot connector
 
-Add a part that swings around one point, like a gate the marble pushes open or a seesaw it tips.
+A pivot joins two shapes at one point. The moving shape can swing in any direction inside a cone, like a
+ball and socket. The part it hangs from is static. The swinging part is dynamic.
 
-**Check:** does the marble still make it to the cup?
+Add one step that would not work without the pivot:
+
+- **Swinging door:** a flap hangs from a static bar across the ramp. The marble pushes through
+- **Wrecking ball:** a ball hangs from a pivot, pulled back. At Play it swings and knocks the marble on
+- **Tipping cup:** a cup on a pivot catches the marble, tips, and dumps it onto the next ramp
+
+**Check:** does the marble make it through 3 times in a row?
+
+**Challenge:** can a pivot connector take a motor? Test it and tell the class.
 
 ## Wednesday: Tracer and field sensor
 

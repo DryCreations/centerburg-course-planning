@@ -21,8 +21,8 @@ Design sheet due after the quiz.
 | Day | What |
 |---|---|
 | **Mon Dec 7** | Quiz, then finish and turn in the design sheet |
-| **Tue** | **Pen tool:** Adobe's in-app tutorial for the Pen and Curvature tools, then trace three simple shapes (a leaf, a heart, a wave) |
-| **Wed** | Pen tool practice: redraw one part of your logo with the Pen tool |
+| **Tue** | **Shape Builder lab:** rebuild a silhouette using only circles, then merge and cut. `week-17/handouts/shape-builder-lab.md`, silhouettes in `week-17/shape-builder-lab/` |
+| **Wed** | To be planned. Pen tool (or the Curvature tool, easier with a mouse) is one option |
 | **Thu** | **Brand in use:** your logo on a business card (3.5 by 2 inches), using your swatches and fonts |
 | **Fri** | Brand in use: a social media post (1080 by 1080 pixels) |
 | **Mon Dec 14 to Tue** | Finish both pieces. Export PNGs |
@@ -38,7 +38,7 @@ Design sheet due after the quiz.
 | Day | What |
 |---|---|
 | **Mon Dec 7** | Finish carving and matching color. Add a title (Essential Graphics) |
-| **Tue** | Audio check (song around -12 to -6, camera audio muted), export H.264 1080p |
+| **Tue** | Finish cuts, color grading, title, audio. Export and show me. Then plan the lip sync video (storyboard, plan). Songs: tell me title and artist, I download them |
 | **Wed** | **Multicam video due.** Lip sync launch: show the summer camp examples. Groups form. Each group submits a song for approval |
 | **Thu** | Plan: `handouts/lip-sync-video-plan.md` (concept, storyboard, shot list, locations, schedule). Camera sign-out explained |
 | **Fri** | Quiz (`week-16/quiz-summary-for-forms.md`, may move). Then planning time |
@@ -55,7 +55,7 @@ docs, a chart of the day, or a short Gimkit. Then the day's activity.
 | Day | What |
 |---|---|
 | **Mon Dec 7** | **Targeted review with the supplement:** Legend 1 bell ringer, four board questions in groups, practice together, problems on their own. Slides: `week-17/slides/uas-monday-dec-7.pptx` |
-| **Tue** | **Tricky non-chart topics:** METARs, density altitude, load factor, mixed-up rules, decision making |
+| **Tue** | **Weather and performance with the supplement:** METAR, TAF, load factor, density altitude. Slides: `week-17/slides/uas-tuesday-dec-8.pptx` |
 | **Wed** | **Plan a waypoint mission** (`handouts/waypoint-mission-plan.md`), indoors |
 | **Thu** | **Fly the waypoint missions** on the two Mavic 3 Classics. Rain plan: build routes in DJI Fly, props off |
 | **Fri** | **Practice test** (`week-17/quiz.md`), then update miss lists |
@@ -84,7 +84,7 @@ already taught, so they are review. Static vs dynamic is the first skill. Handou
 | Day | Parts | Build |
 |---|---|---|
 | **Mon Dec 7** | Static vs dynamic. Axle and slider (review) | Static ramps and cup, dynamic marble, a paddle and a pusher |
-| **Tue** | Pivot connector | A swinging gate or seesaw |
+| **Tue** | Pivot connector (swings in a cone) | A swinging door, wrecking ball, or tipping cup the marble depends on |
 | **Wed** | Tracer and field sensor | Trace the marble's path. A sensor that starts a motor when the marble arrives |
 | **Thu** | IMU sensor | Something that reacts when a part tips. Finish: 5 steps |
 | **Fri** | **Quiz** (`week-17/quiz.md`) | Show your machine. Turn in |
@@ -111,7 +111,9 @@ names checked, photos planned.
 
 ---
 
-## Today, Mon Dec 7
+## Daily slides
 
-One deck for Yearbook, DT, V&S, and MS CS: `program/slides/monday-dec-7.pptx`. UAS has its own:
-`courses/aviation-uas/planning/week-17/slides/uas-monday-dec-7.pptx`.
+- **Mon Dec 7:** `program/slides/monday-dec-7.pptx` (Yearbook, DT, V&S, MS CS). UAS:
+  `courses/aviation-uas/planning/week-17/slides/uas-monday-dec-7.pptx`
+- **Tue Dec 8:** `program/slides/tuesday-dec-8.pptx` (Yearbook, DT, V&S, MS CS). UAS:
+  `courses/aviation-uas/planning/week-17/slides/uas-tuesday-dec-8.pptx`

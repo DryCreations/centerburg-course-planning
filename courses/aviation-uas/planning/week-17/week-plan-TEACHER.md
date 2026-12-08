@@ -5,7 +5,7 @@
 | Day | What | Standards |
 |---|---|---|
 | **Mon** | **Targeted review with the supplement.** Legend 1 bell ringer, what we are missing, four board questions in groups, practice together, then problems on their own from figures they find | 7.1.9, 7.11.8, 7.5.2 |
-| **Tue** | **The tricky non-chart topics:** METARs, density altitude, load factor, the rules people mix up, decision making | 7.11.4, 7.11.11, 7.9.4 |
+| **Tue** | **Weather and performance with the supplement:** METAR (Fig 12), TAF (Fig 15), load factor (Fig 2), density altitude (Fig 8). Same routine as Monday | 7.11.4, 7.11.11, 7.11.10 |
 | **Wed** | **Plan a waypoint mission** indoors, so Thursday is all flying | 7.11.7, 7.11.5, 7.11.14 |
 | **Thu** | **Fly the waypoint missions** outside. Two Mavic 3 Classics, two teams | 7.11.18, 7.12.2, 7.12.3 |
 | **Fri** | **Practice test** (`quiz.md`, 20 questions), then update miss lists | Mixed |
@@ -83,33 +83,48 @@ Supplement 2-28. More sectionals: 59, 69 to 71, 74 to 76, 78, 80. More Chart Sup
 | 19 | 2,320 ft. CTAF 122.8. Runway 01 ("Rgt tfc") |
 | 20 | 1 1/2 statute miles, overcast at 700 ft. No: Part 107 needs 3 statute miles visibility |
 
-## Tuesday: the tricky non-chart topics
+## Tuesday: weather and performance with the supplement
 
-Open with two Monday questions from memory (no slides, no notes), then one short block per topic. **Same
-routine as Monday: supplement open.** The METAR, density altitude, and load factor questions on the test
-point to figures in the supplement too, so groups find the figure first. Figures: 12 (METAR, 2-12), 15 (TAF, 2-15),
-8 (density altitude, 2-8), 2 (load factor, 2-2). Monday's problem 20 started METARs. Each
-block: one example, one practice question, then the rule goes on the miss list.
+**Slides:** `slides/uas-tuesday-dec-8.pptx`, UAS only. **Assignment:** `handouts/weather-and-performance.md`
+(20 questions, in slide order). Same routine as Monday. Speaker notes say what to explain.
 
-1. **METARs.** Times are Zulu. Wind `27015G25KT` = from 270 at 15 knots, gusts 25. Visibility in statute
-   miles. **Ceiling = the lowest BKN or OVC layer** (FEW and SCT are not ceilings). Heights in hundreds of
-   feet AGL: `BKN008` = 800 ft
-2. **Density altitude.** Hot, high, and humid = thinner air = less lift and weaker props. Higher density
-   altitude, worse performance
-3. **Load factor.** A steep turn adds load and raises stall speed. A 60 degree bank = 2 G
-4. **The rules people mix up:**
-   - 400 ft AGL, or higher if within 400 ft of a structure (up to 400 ft above its top)
-   - 100 mph (87 knots) top speed
-   - 3 statute miles visibility. Clouds: 500 ft below, 2,000 ft horizontal
-   - Report to the FAA within **10 days** if serious injury or over **$500** damage (not counting the drone)
-   - Recurrent training every **24 calendar months**
-   - Alcohol: 8 hours bottle to throttle, and under 0.04
-   - Change of address: 30 days
-   - Night: anti-collision lights visible for 3 statute miles
-5. **Decision making.** The five hazardous attitudes and their antidotes. Most-missed pair: **resignation**
-   ("what's the use?") is fixed by "I'm not helpless. I can make a difference"
+| Part | Time | How |
+|---|---|---|
+| Bell ringer | 4 min | Contents page v: find the pages for Figures 12, 15, 2, 8 |
+| METAR and TAF | 10 min | The KINK METAR piece by piece, then the TAF words (FM, TEMPO, BECMG, PROB40) |
+| Performance | 5 min | Figure 2 (load factor) and Figure 8 (density altitude: table, then graph) |
+| Board questions | 15 min | 4 questions, 3 minutes per group, share answer, where, and why |
+| Practice together | 8 min | Figure 12, then Figure 15, three questions and three answers each |
+| On your own | Rest | Six problems by figure and page, no screenshots |
 
-Then 107ready, mixed topics (not just charts).
+**Not in the supplement, so it goes on the miss list:** METAR and TAF codes (BR, FG, HZ, RA, TS, FM, TEMPO,
+BECMG, PROB), and the Part 107 weather minimums (3 SM visibility, 500 ft below and 2,000 ft sideways from
+clouds).
+
+### Answer key: `handouts/weather-and-performance.md`
+
+| # | Answer |
+|---|---|
+| 1 | 2-12 |
+| 2 | 2-15 |
+| 3 | 2-2 |
+| 4 | 2-8 |
+| 5 | 200 ft AGL: clouds at 700 ft (SCT007), minus 500 ft |
+| 6 | PROB40 1220/1222: 40% chance of 1 SM, thunderstorms and rain, overcast 800 ft with cumulonimbus |
+| 7 | About 38 lb: 33 x 1.154 |
+| 8 | About 3,000 ft. Pressure altitude 1,000 (29.92 = 0), then 30 C up to the 1,000 ft line |
+| 9 | From 110 at 12 knots, gusting 18. Visibility 15 SM |
+| 10 | No. SCT150 is scattered. Only BKN or OVC is a ceiling |
+| 11 | 1/2 SM in fog, overcast at 500 ft. Part 107 needs 3 SM |
+| 12 | The 5th at 1200Z to the 6th at 1800Z |
+| 13 | Temporarily, between 1300Z and 1600Z on the 5th: 1 1/2 SM in mist |
+| 14 | From 1600Z on the 5th: wind 180 at 10 knots, more than 6 SM, sky clear |
+| 15 | 16 C and 15 C. Close together means fog or mist is likely, and BR (mist) is already reported |
+| 16 | RA = rain. RMK RAB35 = remark: rain began at 35 minutes past the hour |
+| 17 | Becoming, between 1000Z and 1200Z on the 13th: calm wind, 3 SM in mist, sky clear |
+| 18 | 40% chance, 0000Z to 0600Z on the 6th: 2 SM in thunderstorms and rain, overcast 800 ft, cumulonimbus |
+| 19 | 1.414 and 2.0. A 10 lb drone at 60 degrees: 20 lb |
+| 20 | 30.30 = -348, so 2,000 - 348 = 1,652 ft |
 
 ## Wednesday: plan a waypoint mission
 
