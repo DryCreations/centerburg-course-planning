@@ -5,7 +5,7 @@
 | Day | What | Standards |
 |---|---|---|
 | **Mon** | **Targeted review with the supplement.** Legend 1 bell ringer, what we are missing, four board questions in groups, practice together, then problems on their own from figures they find | 7.1.9, 7.11.8, 7.5.2 |
-| **Tue** | **Weather and performance with the supplement:** METAR (Fig 12), TAF (Fig 15), load factor (Fig 2), density altitude (Fig 8). Same routine as Monday | 7.11.4, 7.11.11, 7.11.10 |
+| **Tue** | **Review Monday's On Your Own, then weather and performance:** a quick METAR refresher, then load factor (Fig 2) and density altitude (Fig 8) taught step by step | 7.11.4, 7.11.11, 7.11.10 |
 | **Wed** | **Plan a waypoint mission** indoors, so Thursday is all flying | 7.11.7, 7.11.5, 7.11.14 |
 | **Thu** | **Fly the waypoint missions** outside. Two Mavic 3 Classics, two teams | 7.11.18, 7.12.2, 7.12.3 |
 | **Fri** | **Practice test** (`quiz.md`, 20 questions), then update miss lists | Mixed |
@@ -86,45 +86,49 @@ Supplement 2-28. More sectionals: 59, 69 to 71, 74 to 76, 78, 80. More Chart Sup
 ## Tuesday: weather and performance with the supplement
 
 **Slides:** `slides/uas-tuesday-dec-8.pptx`, UAS only. **Assignment:** `handouts/weather-and-performance.md`
-(20 questions, in slide order). Same routine as Monday. Speaker notes say what to explain.
+(10 questions, in slide order). Speaker notes say what to explain.
 
-| Part | Time | How |
-|---|---|---|
-| Bell ringer | 4 min | Contents page v: find the pages for Figures 12, 15, 2, 8 |
-| METAR and TAF | 10 min | The KINK METAR piece by piece, then the TAF words (FM, TEMPO, BECMG, PROB40) |
-| Performance | 5 min | Figure 2 (load factor) and Figure 8 (density altitude: table, then graph) |
-| Board questions | 15 min | 4 questions, 3 minutes per group, share answer, where, and why |
-| Practice together | 8 min | Figure 12, then Figure 15, three questions and three answers each |
-| On your own | Rest | Six problems by figure and page, no screenshots |
+**As they come in, they open three things:** the testing supplement, yesterday's finished worksheet
+(`finding-it-in-the-supplement.md`), and a new copy of today's.
 
-**Not in the supplement, so it goes on the miss list:** METAR and TAF codes (BR, FG, HZ, RA, TS, FM, TEMPO,
-BECMG, PROB), and the Part 107 weather minimums (3 SM visibility, 500 ft below and 2,000 ft sideways from
-clouds).
+| Part | Slides | Time | How |
+|---|---|---|---|
+| Review yesterday | Review list, then Review 1 to 6 | 12 min | One slide per On Your Own problem: the figure, the answer, and where it is. Students fix misses in a different color |
+| METAR refresher | Quick Refresher | 3 min | Already covered well, so just the KINK line and the Part 107 weather minimums |
+| Load factor (new) | New: Load Factor | 6 min | What it is, then Figure 2 in three steps. Do the 5 lb example on the board |
+| Density altitude (new) | Part 1 the table, Part 2 the graph | 8 min | Pressure altitude from the table, then the graph. Trace the pink example path on the screen |
+| Board questions | 3 questions, each with an answer slide | 10 min | KLAX clouds, load factor, density altitude |
+| Practice together | Figure 12, then answers | 5 min | Three METAR questions |
+| On your own | 4 problems, then answers | Rest | Find the figure by page number |
+
+**Not in the supplement, so it goes on the miss list:** METAR codes, the Part 107 weather minimums (3 SM
+visibility, 500 ft below and 2,000 ft sideways from clouds), and the Class B number rule.
+
+### Review answers: yesterday's On Your Own
+
+| # | Answer |
+|---|---|
+| 1 | Minot: yes, a tower. Blue, CT 118.2. Class D top [42] = 4,200 ft MSL |
+| 2 | Shoshone Co: 2,227 ft MSL elevation, *L lights with limits, 53 = 5,300 ft runway, 122.8 CTAF, RP 7 = right traffic on Runway 7 |
+| 3 | Bulldog C MOA: no permission needed. 300 ft AGL is not inside it (it excludes 1,500 ft AGL and below) |
+| 4 | Area 7: Class B from 4,000 to 11,000 ft MSL |
+| 5 | Coeur d'Alene: 2,320 ft, CTAF 122.8, Runway 01 right traffic |
+| 6 | KMDW: 1 1/2 SM, overcast 700 ft. No, Part 107 needs 3 SM |
 
 ### Answer key: `handouts/weather-and-performance.md`
 
 | # | Answer |
 |---|---|
-| 1 | 2-12 |
-| 2 | 2-15 |
-| 3 | 2-2 |
-| 4 | 2-8 |
-| 5 | 200 ft AGL: clouds at 700 ft (SCT007), minus 500 ft |
-| 6 | PROB40 1220/1222: 40% chance of 1 SM, thunderstorms and rain, overcast 800 ft with cumulonimbus |
-| 7 | About 38 lb: 33 x 1.154 |
-| 8 | About 3,000 ft. Pressure altitude 1,000 (29.92 = 0), then 30 C up to the 1,000 ft line |
-| 9 | From 110 at 12 knots, gusting 18. Visibility 15 SM |
-| 10 | No. SCT150 is scattered. Only BKN or OVC is a ceiling |
-| 11 | 1/2 SM in fog, overcast at 500 ft. Part 107 needs 3 SM |
-| 12 | The 5th at 1200Z to the 6th at 1800Z |
-| 13 | Temporarily, between 1300Z and 1600Z on the 5th: 1 1/2 SM in mist |
-| 14 | From 1600Z on the 5th: wind 180 at 10 knots, more than 6 SM, sky clear |
-| 15 | 16 C and 15 C. Close together means fog or mist is likely, and BR (mist) is already reported |
-| 16 | RA = rain. RMK RAB35 = remark: rain began at 35 minutes past the hour |
-| 17 | Becoming, between 1000Z and 1200Z on the 13th: calm wind, 3 SM in mist, sky clear |
-| 18 | 40% chance, 0000Z to 0600Z on the 6th: 2 SM in thunderstorms and rain, overcast 800 ft, cumulonimbus |
-| 19 | 1.414 and 2.0. A 10 lb drone at 60 degrees: 20 lb |
-| 20 | 30.30 = -348, so 2,000 - 348 = 1,652 ft |
+| 1 | 200 ft AGL: clouds at 700 ft (SCT007), minus 500 ft |
+| 2 | About 38 lb: 33 x 1.154 |
+| 3 | About 4,400 ft. Pressure altitude 2,000 (29.92 = 0), then 32 C up to the 2,000 ft line, read left |
+| 4 | From 110 at 12 knots, gusting 18. Visibility 15 SM |
+| 5 | No. SCT150 is scattered. Only BKN or OVC is a ceiling |
+| 6 | 1/2 SM in fog, overcast at 500 ft. Part 107 needs 3 SM |
+| 7 | 16 C and 15 C. Close together means fog or mist is likely, and BR (mist) is already reported |
+| 8 | 40% chance, 0000Z to 0600Z on the 6th: 2 SM in thunderstorms and rain, overcast 800 ft, cumulonimbus |
+| 9 | 1.414 and 2.0. A 10 lb drone at 60 degrees: 20 lb |
+| 10 | 30.30 = -348, so 2,000 - 348 = 1,652 ft |
 
 ## Wednesday: plan a waypoint mission
 
