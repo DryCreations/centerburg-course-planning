@@ -9,7 +9,7 @@
 | `shape-builder-lab/hint-guides/` | **Post Tuesday** | The same shapes with their circles drawn on, for students who get stuck |
 | `shape-builder-lab/photos/` | **Post Tuesday** | 15 animal photos for Part 2 (credits in `CREDITS.md`) |
 | `shape-builder-lab/choices-sheet.png`, `photo-choices-sheet.png` | You | Each set on one image |
-| `shape-builder-lab/example-elephant-*.png` | You | The worked example: photo, basic shapes, finished logo |
+| `shape-builder-lab/example-owl-*.png` | You | The worked example: photo, shapes traced on it, finished logo |
 | `program/weeks-17-18-plan.md` | You | The two-week plan |
 | `program/slides/tuesday-dec-8.pptx` | You | Tuesday's slides (Yearbook, DT, V&S, MS CS) |
 
