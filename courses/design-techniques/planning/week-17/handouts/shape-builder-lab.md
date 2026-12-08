@@ -14,8 +14,8 @@
 
 1. New document, 1000 x 1000 px. File > Place the picture
 2. Set its opacity to 50%, then lock it (Ctrl+2, Cmd+2 on Mac)
-3. Draw shapes over it: Ellipse (L), Rectangle (M), Rounded Rectangle, Polygon, Star. Hold Shift for
-   perfect circles and squares. No fill, a bright stroke
+3. Draw shapes on top of the picture so each edge sits on a curve in the picture: Ellipse (L), Rectangle
+   (M), Rounded Rectangle, Polygon, Star. No fill, a bright stroke
 4. Select all your shapes. Shape Builder (Shift+M): drag across pieces to merge them
 5. Hold Alt (Option on Mac) and click pieces to delete them
 6. Fill it, remove the stroke, hide the picture
@@ -27,12 +27,13 @@ snail). Every edge is part of a circle, so use circles only. Stuck? Open the hin
 
 ## Part 2: From a photo to a logo (7.4.4, 7.4.8)
 
-Pick an animal from the Photos folder, or find your own photo and check with me first. Build a logo of it
-from basic shapes.
+Pick an animal from the Photos folder, or find your own photo and check with me first. Place it, then
+trace it with basic shapes: lay each shape on the photo so its edge matches a curve of the animal (an ear,
+the head, a leg). Then merge and cut.
 
 - About 5 to 12 shapes
 - 1 or 2 colors
-- Keep only what makes the animal recognizable. A logo is not a tracing
+- Leave out details like wrinkles and fur. Keep only what makes the animal recognizable
 
 ## Notes (7.4.4, 7.4.8, 7.4.5)
 
@@ -44,7 +45,7 @@ from basic shapes.
 ## Turn in
 
 - Part 1: a screenshot with the circles showing and one of the finished shape
-- Part 2: a screenshot with the shapes showing and one of the finished logo
+- Part 2: a screenshot with the shapes showing on the photo and one of the finished logo
 - The four notes answers
 
 ## Graded on
