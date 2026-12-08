@@ -21,7 +21,7 @@ Design sheet due after the quiz.
 | Day | What |
 |---|---|
 | **Mon Dec 7** | Quiz, then finish and turn in the design sheet |
-| **Tue** | **Shape Builder lab:** rebuild a silhouette using only circles, then merge and cut. `week-17/handouts/shape-builder-lab.md`, silhouettes in `week-17/shape-builder-lab/` |
+| **Tue** | **Shape Builder lab:** Part 1 match a circle-built silhouette, Part 2 build a logo from an animal photo with basic shapes. `week-17/handouts/shape-builder-lab.md`, silhouettes in `week-17/shape-builder-lab/` |
 | **Wed** | To be planned. Pen tool (or the Curvature tool, easier with a mouse) is one option |
 | **Thu** | **Brand in use:** your logo on a business card (3.5 by 2 inches), using your swatches and fonts |
 | **Fri** | Brand in use: a social media post (1080 by 1080 pixels) |

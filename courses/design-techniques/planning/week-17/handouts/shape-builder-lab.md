@@ -1,4 +1,4 @@
-# Shape Builder Lab: Build It From Circles
+# Shape Builder Lab: Build It From Shapes
 
 **Design Techniques | Tuesday, one day**
 
@@ -10,35 +10,43 @@
 
 ---
 
-## The steps
+## How to build it
 
-Pick a silhouette from the Classroom folder (easy: moon, cloud, mushroom, leaf; medium: cat, fish; hard:
-bird, snail). Or find your own simple, solid silhouette and check with me first.
-
-1. New document, 1000 x 1000 px. File > Place the silhouette
+1. New document, 1000 x 1000 px. File > Place the picture
 2. Set its opacity to 50%, then lock it (Ctrl+2, Cmd+2 on Mac)
-3. Ellipse tool (L). Hold Shift for a perfect circle. No fill, a bright stroke
-4. Add circles until every edge of the silhouette sits on part of a circle
-5. Select all the circles. Shape Builder (Shift+M): drag across pieces to merge them
-6. Hold Alt (Option on Mac) and click pieces to delete them
-7. Fill the shape, remove the stroke, hide the picture
+3. Draw shapes over it: Ellipse (L), Rectangle (M), Rounded Rectangle, Polygon, Star. Hold Shift for
+   perfect circles and squares. No fill, a bright stroke
+4. Select all your shapes. Shape Builder (Shift+M): drag across pieces to merge them
+5. Hold Alt (Option on Mac) and click pieces to delete them
+6. Fill it, remove the stroke, hide the picture
 
-Stuck? Open the hint file for your shape. It shows the circles.
+## Part 1: Match a silhouette (7.4.4, 7.4.8)
+
+Pick one from the Silhouettes folder (easy: moon, cloud, mushroom, leaf; medium: cat, fish; hard: bird,
+snail). Every edge is part of a circle, so use circles only. Stuck? Open the hint file for your shape.
+
+## Part 2: From a photo to a logo (7.4.4, 7.4.8)
+
+Pick an animal from the Photos folder, or find your own photo and check with me first. Build a logo of it
+from basic shapes.
+
+- About 5 to 12 shapes
+- 1 or 2 colors
+- Keep only what makes the animal recognizable. A logo is not a tracing
 
 ## Notes (7.4.4, 7.4.8, 7.4.5)
 
-1. Which silhouette did you build, and how many circles did it take?
-2. Name one piece you merged and one piece you deleted.
-3. Zoom in to 800% on the original picture and on your shape. What is different, and why?
-4. Where could you use this in your own logo or brand?
+1. Which silhouette did you match in Part 1, and how many circles did it take?
+2. Which animal did you pick in Part 2? Which shapes did you use for which parts?
+3. What did you leave out of the photo, and why?
+4. Zoom in to 800% on the photo and on your logo. What is different, and why?
 
 ## Turn in
 
-- A screenshot with your circles showing
-- A screenshot of the finished shape
-- Then a second silhouette, harder than the first
+- Part 1: a screenshot with the circles showing and one of the finished shape
+- Part 2: a screenshot with the shapes showing and one of the finished logo
+- The four notes answers
 
 ## Graded on
 
-Two silhouettes built only from circles and Shape Builder, both screenshots for each, and the four notes
-answers.
+Both parts built with shapes and Shape Builder, all four screenshots, and the notes.
