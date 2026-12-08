@@ -10,6 +10,8 @@
 | `shape-builder-lab/photos/` | **Post Tuesday** | 15 animal photos for Part 2 (credits in `CREDITS.md`) |
 | `shape-builder-lab/choices-sheet.png`, `photo-choices-sheet.png` | You | Each set on one image |
 | `shape-builder-lab/example-owl-*.png` | You | The worked example: photo, shapes traced on it, finished logo |
+| `slides/dt-logo-ideas.pptx` | **Show Wednesday** | Five example animals (penguin, snail, sea turtle, rabbit, bald eagle), each as a basic logo and then with details |
+| `shape-builder-lab/examples/` | You | Each example's four images (shapes, basic, shapes with details, finished) and a one-page sheet per animal |
 | `program/weeks-17-18-plan.md` | You | The two-week plan |
 | `program/slides/tuesday-dec-8.pptx` | You | Tuesday's slides (Yearbook, DT, V&S, MS CS) |
 

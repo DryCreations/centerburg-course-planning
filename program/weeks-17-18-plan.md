@@ -22,7 +22,7 @@ Design sheet due after the quiz.
 |---|---|
 | **Mon Dec 7** | Quiz, then finish and turn in the design sheet |
 | **Tue** | **Shape Builder lab:** Part 1 match a circle-built silhouette, Part 2 build a logo from an animal photo with basic shapes. `week-17/handouts/shape-builder-lab.md`, silhouettes in `week-17/shape-builder-lab/` |
-| **Wed** | To be planned. Pen tool (or the Curvature tool, easier with a mouse) is one option |
+| **Wed** | Keep building the Part 2 logo. Show `week-17/slides/dt-logo-ideas.pptx`: five animals, basic logo then details |
 | **Thu** | **Brand in use:** your logo on a business card (3.5 by 2 inches), using your swatches and fonts |
 | **Fri** | Brand in use: a social media post (1080 by 1080 pixels) |
 | **Mon Dec 14 to Tue** | Finish both pieces. Export PNGs |
