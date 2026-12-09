@@ -130,18 +130,25 @@ visibility, 500 ft below and 2,000 ft sideways from clouds), and the Class B num
 | 9 | 1.414 and 2.0. A 10 lb drone at 60 degrees: 20 lb |
 | 10 | 30.30 = -348, so 2,000 - 348 = 1,652 ft |
 
-## Wednesday: review, quiz prep, waypoint plan
+## Wednesday: bell ringer, review, waypoints
 
-**Slides:** `slides/uas-wednesday-dec-9.pptx`. **Post:** `handouts/quiz-study-guide.md` (study guide for
-Friday) and `handouts/waypoint-mission-plan.md` (one per team). They open: the supplement, Tuesday's
-worksheet, and the mission plan.
+**Slides:** `slides/uas-wednesday-dec-9.pptx`. **Post:** `handouts/quiz-study-guide.md`. Students open the
+supplement and Tuesday's worksheet, and answer two bell ringer questions in Tuesday's doc.
 
-Review answers (Tuesday's On Your Own): KLAX 16 C and 15 C, close means fog or mist likely, BR already
+**Bell ringer answers:** (1) 12 x 1.414 = about 17 lb. (2) 30.00 = -73, so pressure altitude 927 ft. Up from
+30 C to just under the 1,000 ft line: density altitude a little under 3,000 ft (accept 2,700 to 3,000).
+
+**Review answers (Tuesday's On Your Own):** KLAX 16 C and 15 C, close means fog or mist likely, BR already
 reported. KOKC PROB40: 40% chance, 0000Z to 0600Z on the 6th, 2 SM in thunderstorms and rain, overcast
 800 ft, CB. Figure 2: 1.414 and 2.0, 20 lb. Figure 8: 30.30 = -348, so 1,652 ft.
 
-Study guide practice answers: 1 IFR, yes. 2 4,000 to 11,000 ft MSL. 3 No, 1/2 SM in fog (needs 3 SM).
+**Study guide practice answers:** 1 IFR, yes. 2 4,000 to 11,000 ft MSL. 3 No, 1/2 SM in fog (needs 3 SM).
 4 40 lb. 5 30.10 = -165, so 835 ft.
+
+**If time:** the DJI Fly waypoint screens, best shown live with a controller under the document camera. The
+team mission plan moves to the start of Thursday.
+
+**Friday quiz:** `quiz.csv` (20 questions) imports with the Apps Script. See `program/quizzes/README.md`.
 
 ### Waypoint planning details
 

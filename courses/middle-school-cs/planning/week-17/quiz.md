@@ -1,6 +1,6 @@
 # Sim Lab Parts Quiz: Friday Dec 11
 
-**Teacher-only file.** 12 multiple-choice questions, 1 point each. For Google Forms: copy each question and
+**Teacher-only file.** 20 multiple-choice questions, 1 point each. For Google Forms: copy each question and
 its four choices. The answer key is at the bottom.
 
 **Check before giving it:** Tinkercad's help pages were blocked from where this was written, so the
@@ -60,7 +60,7 @@ the parts actually do in Sim Lab and adjust the wording if needed.
 
 **8.** What does a field sensor do in your machine?
 
-- A. It measures how far a part has tipped
+- A. It measures how far a part has tipped over to one side
 - B. It detects when something enters its area
 - C. It draws the ball's path
 - D. It spins a motor by itself
@@ -84,7 +84,7 @@ the parts actually do in Sim Lab and adjust the wording if needed.
 - A. In the shape's color settings
 - B. In the controller, with Edit code
 - C. In the tracer
-- D. In the 3D view's workplane
+- D. On the workplane in the 3D design view, under the shapes
 
 **12.** Your ramp falls over as soon as you press Play. What is the fix?
 
@@ -93,15 +93,72 @@ the parts actually do in Sim Lab and adjust the wording if needed.
 - C. Add a motor to it
 - D. Make the ramp static
 
+**13.** Which parts of your contraption should be static?
+
+- A. The marble
+- B. A swinging door
+- C. The ramps and walls
+- D. A paddle wheel spun by a motor on an axle
+
+**14.** You want the marble to roll and fall. What setting does the marble need?
+
+- A. Static
+- B. Dynamic
+- C. Locked
+- D. Hidden
+
+**15.** How does a pivot connector let a part move?
+
+- A. Swinging in a cone around one point
+- B. Sliding in a straight line
+- C. Spinning around one line only
+- D. It does not let the part move at all, it locks it in place
+
+**16.** Your marble keeps missing the next ramp. Which part helps you see exactly where it goes?
+
+- A. A slider
+- B. A pivot
+- C. A static wall
+- D. A tracer
+
+**17.** In the controller code, which block keeps checking the sensor the whole time the simulation runs?
+
+- A. on start
+- B. forever
+- C. wait
+- D. on key press
+
+**18.** What does "set drive strength Paddle to 0 %" do?
+
+- A. Spins the paddle as fast as it can
+- B. Deletes the paddle
+- C. Turns the paddle's motor off
+- D. Makes the paddle static
+
+**19.** Your motor starts the moment you press Play, before the marble gets there. What is the fix?
+
+- A. In on start, set the motor's drive strength to 0
+- B. Make the marble static
+- C. Delete the field sensor
+- D. Add a tracer to the motor so you can watch it spin at the start
+
+**20.** The marble gets stuck on top of a swinging door. What is the best first thing to try?
+
+- A. Make the door static
+- B. Make the ramp before it steeper
+- C. Delete the pivot connector and glue the door to the frame
+- D. Turn off gravity
+
 ---
 
 ## Answer key
 
-| Q | Answer | Q | Answer | Q | Answer |
-|---|---|---|---|---|---|
-| 1 | B | 5 | B | 9 | C |
-| 2 | A | 6 | C | 10 | A |
-| 3 | C | 7 | A | 11 | B |
-| 4 | D | 8 | B | 12 | D |
+| Q | Answer | Q | Answer | Q | Answer | Q | Answer |
+|---|---|---|---|---|---|---|---|
+| 1 | B | 6 | C | 11 | B | 16 | D |
+| 2 | A | 7 | A | 12 | D | 17 | B |
+| 3 | C | 8 | B | 13 | C | 18 | C |
+| 4 | D | 9 | C | 14 | B | 19 | A |
+| 5 | B | 10 | A | 15 | A | 20 | B |
 
-**Answer spread:** A 3, B 4, C 3, D 2.
+**Answer spread:** A 5, B 7, C 5, D 3. The CSV for Google Forms is `quiz.csv`.

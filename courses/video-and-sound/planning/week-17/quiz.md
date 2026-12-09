@@ -1,6 +1,6 @@
 # Video & Sound Quiz: Multicam Editing and Sync
 
-**Teacher-only file.** 15 multiple-choice questions, 1 point each. For Google Forms: copy each question and
+**Teacher-only file.** 20 multiple-choice questions, 1 point each. For Google Forms: copy each question and
 its four choices. No images needed. The answer key is at the bottom.
 
 ---
@@ -111,16 +111,51 @@ monitor?
 - C. A still image
 - D. The Premiere project file
 
+**16.** You want to flag every chorus on the timeline so you can find it fast. What do you add?
+
+- A. A marker
+- B. A new sequence
+- C. A bin
+- D. A transition
+
+**17.** A shot of the crowd clapping is dropped in between performance shots. What is it called?
+
+- A. Master audio
+- B. A cutaway, or B-roll
+- C. Scratch audio
+- D. A sync point for lining up all the cameras
+
+**18.** You want to move a camera's video without moving its audio. What do you do first?
+
+- A. Lock the video track
+- B. Mute the audio track
+- C. Unlink the clip
+- D. Export the clip
+
+**19.** You select all your camera clips and the song. Which Premiere Pro command lines them up by sound?
+
+- A. Ripple Delete
+- B. Nest
+- C. Scene Edit Detection on every camera clip
+- D. Synchronize, by audio
+
+**20.** A clip is only 2 frames out of sync. What is the best fix?
+
+- A. Nudge the clip one frame at a time
+- B. Re-record the whole song
+- C. Change the whole sequence to 60 frames per second
+- D. Turn up the camera audio
+
 ---
 
 ## Answer key
 
-| Q | Answer | Q | Answer | Q | Answer |
-|---|---|---|---|---|---|
-| 1 | B | 6 | A | 11 | C |
-| 2 | C | 7 | C | 12 | A |
-| 3 | A | 8 | B | 13 | B |
-| 4 | D | 9 | A | 14 | C |
-| 5 | B | 10 | D | 15 | A |
+| Q | Answer | Q | Answer | Q | Answer | Q | Answer |
+|---|---|---|---|---|---|---|---|
+| 1 | B | 6 | A | 11 | C | 16 | A |
+| 2 | C | 7 | C | 12 | A | 17 | B |
+| 3 | A | 8 | B | 13 | B | 18 | C |
+| 4 | D | 9 | A | 14 | C | 19 | D |
+| 5 | B | 10 | D | 15 | A | 20 | A |
 
-**Answer spread:** A 5, B 4, C 4, D 2.
+**Answer spread:** A 7, B 5, C 5, D 3. The CSV for Google Forms is `quiz.csv`.

@@ -26,7 +26,7 @@ Google Forms: copy each question and its choices. No images needed. The answer k
 **4.** A chart shows an area labeled A-292. What is true about flying a drone there?
 
 - A. No permission needed, but watch for lots of training flights
-- B. It is closed to all aircraft at all times, including drones
+- B. It is closed to all aircraft at all times, drones included, day and night
 - C. You need ATC clearance before entering it at any altitude
 
 **5.** A spot on the chart has no shading near it and no other airspace charted. Where does Class E begin?
