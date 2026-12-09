@@ -9,6 +9,8 @@ Missed-question review, tricky topics, waypoint flying Thursday, practice test F
 | `handouts/finding-it-in-the-supplement.md` | **Post Monday** | The Monday assignment: 20 questions in slide order |
 | `slides/uas-tuesday-dec-8.pptx` | **Post Tuesday** | Tuesday's slides, UAS only |
 | `handouts/weather-and-performance.md` | **Post Tuesday** | The Tuesday assignment: 10 questions in slide order, plus fixing Monday's misses |
+| `slides/uas-wednesday-dec-9.pptx` | **Post Wednesday** | Wednesday's slides, UAS only |
+| `handouts/quiz-study-guide.md` | **Post Wednesday** | Study guide for Friday's quiz |
 | `handouts/waypoint-mission-plan.md` | **Post Wednesday** | Each team plans its waypoint mission |
 | `quiz.md` | You | Friday's 20-question practice test with answer key |
 | `slides/images/` | You | Chart crops from the students' screenshots, used in Monday's slides |

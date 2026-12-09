@@ -8,7 +8,7 @@
 | **Tue** | **Review Monday's On Your Own, then weather and performance:** a quick METAR refresher, then load factor (Fig 2) and density altitude (Fig 8) taught step by step | 7.11.4, 7.11.11, 7.11.10 |
 | **Wed** | **Plan a waypoint mission** indoors, so Thursday is all flying | 7.11.7, 7.11.5, 7.11.14 |
 | **Thu** | **Fly the waypoint missions** outside. Two Mavic 3 Classics, two teams | 7.11.18, 7.12.2, 7.12.3 |
-| **Fri** | **Practice test** (`quiz.md`, 20 questions), then update miss lists | Mixed |
+| **Fri** | **Quiz** (`quiz.md`, 20 questions, study guide posted Wednesday), then update miss lists | Mixed |
 
 Files: Monday's UAS slides are `slides/uas-monday-dec-7.pptx` (UAS only). Chart crops from the students' screenshots
 are in `slides/images/`. Student worksheets: `handouts/finding-it-in-the-supplement.md` (Monday) and
@@ -130,7 +130,20 @@ visibility, 500 ft below and 2,000 ft sideways from clouds), and the Class B num
 | 9 | 1.414 and 2.0. A 10 lb drone at 60 degrees: 20 lb |
 | 10 | 30.30 = -348, so 2,000 - 348 = 1,652 ft |
 
-## Wednesday: plan a waypoint mission
+## Wednesday: review, quiz prep, waypoint plan
+
+**Slides:** `slides/uas-wednesday-dec-9.pptx`. **Post:** `handouts/quiz-study-guide.md` (study guide for
+Friday) and `handouts/waypoint-mission-plan.md` (one per team). They open: the supplement, Tuesday's
+worksheet, and the mission plan.
+
+Review answers (Tuesday's On Your Own): KLAX 16 C and 15 C, close means fog or mist likely, BR already
+reported. KOKC PROB40: 40% chance, 0000Z to 0600Z on the 6th, 2 SM in thunderstorms and rain, overcast
+800 ft, CB. Figure 2: 1.414 and 2.0, 20 lb. Figure 8: 30.30 = -348, so 1,652 ft.
+
+Study guide practice answers: 1 IFR, yes. 2 4,000 to 11,000 ft MSL. 3 No, 1/2 SM in fog (needs 3 SM).
+4 40 lb. 5 30.10 = -165, so 835 ft.
+
+### Waypoint planning details
 
 **Before Wednesday:** update both drones and both controllers. Waypoint flight on the Mavic 3 Classic needs
 aircraft firmware v01.00.0300 or later and DJI Fly v1.9.0 or later. Open DJI Fly on each controller and

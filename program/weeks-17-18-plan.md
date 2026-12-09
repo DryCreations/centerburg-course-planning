@@ -41,7 +41,7 @@ Design sheet due after the quiz.
 | **Tue** | Finish cuts, color grading, title, audio. Export and show me. Then plan the lip sync video (storyboard, plan). Songs: tell me title and artist, I download them |
 | **Wed** | **Multicam video due.** Lip sync launch: show the summer camp examples. Groups form. Each group submits a song for approval |
 | **Thu** | Plan: `handouts/lip-sync-video-plan.md` (concept, storyboard, shot list, locations, schedule). Camera sign-out explained |
-| **Fri** | Quiz (`week-16/quiz-summary-for-forms.md`, may move). Then planning time |
+| **Fri** | Quiz (`week-17/quiz.md`, 15 questions, may move). Then planning time |
 | **Mon Dec 14 to Wed** | Record: in class, or with a signed-out camera at home. Footage only: the song is the audio, so no mics needed |
 | **Thu to Fri** | Import, sync clips to the song with the same skills as the multicam, start the edit. Finish in January |
 
@@ -58,7 +58,7 @@ docs, a chart of the day, or a short Gimkit. Then the day's activity.
 | **Tue** | **Weather and performance with the supplement:** METAR, TAF, load factor, density altitude. Slides: `week-17/slides/uas-tuesday-dec-8.pptx` |
 | **Wed** | **Plan a waypoint mission** (`handouts/waypoint-mission-plan.md`), indoors |
 | **Thu** | **Fly the waypoint missions** on the two Mavic 3 Classics. Rain plan: build routes in DJI Fly, props off |
-| **Fri** | **Practice test** (`week-17/quiz.md`), then update miss lists |
+| **Fri** | **Quiz** (`week-17/quiz.md`, study guide posted Wednesday), then update miss lists |
 | **Mon Dec 14** | **GIS intro** (7.10.1 to 7.10.3): what GIS and remote sensing are. Tour Google Earth on the web: layers, measuring, elevation |
 | **Tue** | **Map Our Campus** in Google My Maps: takeoff zones, obstacles with heights (reuse Wednesday's waypoint plan), the airspace (7.10.4, 7.10.5) |
 | **Wed** | Finish the map. GIS concepts: vector vs raster data, elevation models (7.10.4 to 7.10.6) |
@@ -119,3 +119,5 @@ Due dates on Classroom:
   `courses/aviation-uas/planning/week-17/slides/uas-monday-dec-7.pptx`
 - **Tue Dec 8:** `program/slides/tuesday-dec-8.pptx` (Yearbook, DT, V&S, MS CS). UAS:
   `courses/aviation-uas/planning/week-17/slides/uas-tuesday-dec-8.pptx`
+- **Wed Dec 9:** `program/slides/wednesday-dec-9.pptx` (Yearbook, DT, V&S, MS CS). UAS:
+  `courses/aviation-uas/planning/week-17/slides/uas-wednesday-dec-9.pptx`
