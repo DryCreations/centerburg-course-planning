@@ -23,8 +23,8 @@ Design sheet due after the quiz.
 | **Mon Dec 7** | Quiz, then finish and turn in the design sheet |
 | **Tue** | **Shape Builder lab:** Part 1 match a circle-built silhouette, Part 2 build a logo from an animal photo with basic shapes. `week-17/handouts/shape-builder-lab.md`, silhouettes in `week-17/shape-builder-lab/` |
 | **Wed** | Keep building the Part 2 logo. Show `week-17/slides/dt-logo-ideas.pptx`: five animals, basic logo then details |
-| **Thu** | **Brand in use:** your logo on a business card (3.5 by 2 inches), using your swatches and fonts |
-| **Fri** | Brand in use: a social media post (1080 by 1080 pixels) |
+| **Thu** | **Pattern from your logo** (Object > Pattern > Make). `week-17/handouts/pattern-and-badge.md` |
+| **Fri** | **Badge with text on a path**, exported as PNG and SVG. Same handout |
 | **Mon Dec 14 to Tue** | Finish both pieces. Export PNGs |
 | **Wed** | Gallery walk and critique: two things that work, one thing to fix |
 | **Thu to Fri** | Revise and turn in. Catch-up time. Optional short quiz Friday on the pen tool and brand terms |
@@ -40,7 +40,7 @@ Design sheet due after the quiz.
 | **Mon Dec 7** | Finish carving and matching color. Add a title (Essential Graphics) |
 | **Tue** | Finish cuts, color grading, title, audio. Export and show me. Then plan the lip sync video (storyboard, plan). Songs: tell me title and artist, I download them |
 | **Wed** | **Multicam video due.** Lip sync launch: show the summer camp examples. Groups form. Each group submits a song for approval |
-| **Thu** | Plan: `handouts/lip-sync-video-plan.md` (concept, storyboard, shot list, locations, schedule). Camera sign-out explained |
+| **Thu** | Plan the lip sync video shot by shot: at least 2 lip sync shots, no sound needed, camera sign-out. Alternatives ready for students who need them (`week-17/alt-projects-TEACHER.md`) |
 | **Fri** | Quiz (`week-17/quiz.md`, 15 questions, may move). Then planning time |
 | **Mon Dec 14 to Wed** | Record: in class, or with a signed-out camera at home. Footage only: the song is the audio, so no mics needed |
 | **Thu to Fri** | Import, sync clips to the song with the same skills as the multicam, start the edit. Finish in January |
@@ -121,3 +121,16 @@ Due dates on Classroom:
   `courses/aviation-uas/planning/week-17/slides/uas-tuesday-dec-8.pptx`
 - **Wed Dec 9:** `program/slides/wednesday-dec-9.pptx` (Yearbook, DT, V&S, MS CS). UAS:
   `courses/aviation-uas/planning/week-17/slides/uas-wednesday-dec-9.pptx`
+- **Thu Dec 10:** `program/slides/thursday-dec-10.pptx` (Yearbook, DT, V&S, MS CS). UAS:
+  `courses/aviation-uas/planning/week-17/slides/uas-thursday-dec-10.pptx`
+
+## Quizzes and study guides this week
+
+| Class | When | Quiz (CSV for the Apps Script) | Study guide |
+|---|---|---|---|
+| Design Techniques | Mon Dec 7 (given) | `courses/design-techniques/planning/week-17/quiz.md` with `quiz-images/` | `week-16/handouts/quiz-review-guide.md` |
+| Unmanned Aircraft Systems | Fri Dec 11 | `courses/aviation-uas/planning/week-17/quiz.csv` (20) | `week-17/handouts/quiz-study-guide.md`, posted Wed |
+| Video & Sound | Fri Dec 11 (may move) | `courses/video-and-sound/planning/week-17/quiz.csv` (20) | None. The Thursday slides list the topics |
+| Middle School CS | Fri Dec 11 | `courses/middle-school-cs/planning/week-17/quiz.csv` (20) | None. The Thursday "Finish Line" slide lists the parts |
+
+Import steps: `program/quizzes/README.md`.

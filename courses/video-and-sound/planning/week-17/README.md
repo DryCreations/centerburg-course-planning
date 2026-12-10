@@ -2,6 +2,10 @@
 
 | File | Who | What |
 |---|---|---|
-| `quiz.md` | You | Friday's multicam quiz: 15 questions and the answer key, ready for Google Forms |
+| `alt-projects-TEACHER.md` | You | Two alternative editing projects, pick one to post |
+| `handouts/alt-stock-clip-music-edit.md` | Students, if chosen | Option A: free Pexels clips cut to a song |
+| `handouts/alt-multicam-practice-pack.md` | Students, if chosen | Option B: a downloadable multicam pack |
+| `quiz.csv` | You | Friday's quiz for the Apps Script import |
+| `quiz.md` | You | Friday's multicam quiz: 20 questions and the answer key, ready for Google Forms |
 | `program/slides/wednesday-dec-9.pptx` | You | Wednesday: video check, camp examples, shot-by-shot planning |
 | `../week-16/handouts/lip-sync-video-plan.md` | Students | The lip sync plan they fill out |

@@ -12,6 +12,8 @@
 | `shape-builder-lab/example-owl-*.png` | You | The worked example: photo, shapes traced on it, finished logo |
 | `slides/dt-logo-ideas.pptx` | **Show Wednesday** | Five example animals (penguin, snail, sea turtle, rabbit, bald eagle), each as a basic logo and then with details |
 | `shape-builder-lab/examples/` | You | Each example's four images (shapes, basic, shapes with details, finished) and a one-page sheet per animal |
+| `handouts/pattern-and-badge.md` | **Post Thursday** | Thursday pattern, Friday badge with text on a path, notes, turn-in |
+| `pattern-badge/` | You | Example pattern tile, pattern, and badge (used in the slides) |
 | `program/weeks-17-18-plan.md` | You | The two-week plan |
 | `program/slides/tuesday-dec-8.pptx` | You | Tuesday's slides (Yearbook, DT, V&S, MS CS) |
 

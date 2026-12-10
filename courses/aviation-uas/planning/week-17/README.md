@@ -11,6 +11,8 @@ Missed-question review, tricky topics, waypoint flying Thursday, practice test F
 | `handouts/weather-and-performance.md` | **Post Tuesday** | The Tuesday assignment: 10 questions in slide order, plus fixing Monday's misses |
 | `slides/uas-wednesday-dec-9.pptx` | **Post Wednesday** | Wednesday's slides, UAS only |
 | `handouts/quiz-study-guide.md` | **Post Wednesday** | Study guide for Friday's quiz |
+| `slides/uas-thursday-dec-10.pptx` | **Thursday** | Finish the plan, DJI Fly waypoint setup, fly, safety, rain plan |
+| `quiz.csv` | You | Friday's quiz for the Apps Script import |
 | `handouts/waypoint-mission-plan.md` | **Post Wednesday** | Each team plans its waypoint mission |
 | `quiz.md` | You | Friday's 20-question practice test with answer key |
 | `slides/images/` | You | Chart crops from the students' screenshots, used in Monday's slides |
