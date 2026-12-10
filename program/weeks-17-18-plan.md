@@ -23,8 +23,8 @@ Design sheet due after the quiz.
 | **Mon Dec 7** | Quiz, then finish and turn in the design sheet |
 | **Tue** | **Shape Builder lab:** Part 1 match a circle-built silhouette, Part 2 build a logo from an animal photo with basic shapes. `week-17/handouts/shape-builder-lab.md`, silhouettes in `week-17/shape-builder-lab/` |
 | **Wed** | Keep building the Part 2 logo. Show `week-17/slides/dt-logo-ideas.pptx`: five animals, basic logo then details |
-| **Thu** | **Pattern from your logo** (Object > Pattern > Make). `week-17/handouts/pattern-and-badge.md` |
-| **Fri** | **Badge with text on a path**, exported as PNG and SVG. Same handout |
+| **Thu** | **Brand Kit:** pattern from your logo, then a badge with text on a path, exactly 2 colors. Slides `week-17/slides/dt-pattern-and-badge.pptx`, handout `pattern-and-badge.md` |
+| **Fri** | **Brand Kit due:** logo, pattern square, badge, PNG and SVG exports |
 | **Mon Dec 14 to Tue** | Finish both pieces. Export PNGs |
 | **Wed** | Gallery walk and critique: two things that work, one thing to fix |
 | **Thu to Fri** | Revise and turn in. Catch-up time. Optional short quiz Friday on the pen tool and brand terms |

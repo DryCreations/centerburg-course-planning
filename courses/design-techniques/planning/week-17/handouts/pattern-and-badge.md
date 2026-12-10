@@ -1,6 +1,6 @@
-# Pattern and Badge: Using Your Animal Logo
+# Brand Kit: Pattern and Badge
 
-**Design Techniques | Thursday and Friday**
+**Design Techniques | Thursday and Friday | Final kit due Friday**
 
 ## Standards
 
@@ -9,49 +9,42 @@
 **7.5.3** Select appropriate kerning, leading, tracking, and other related formatting.
 **7.4.7** Optimize and export graphics files for intended use.
 
-Open your animal logo from the Shape Builder Lab. Make sure it is one finished shape (select it, then
-Object > Compound Path > Make, or group it).
+**Strictly 2 colors.** One dark, one light, saved as swatches. Every piece uses only those two. The
+step-by-step slides are posted with this assignment.
 
 ---
 
-## Thursday: a pattern from your logo (7.4.2, 7.4.4)
+## Your final kit (7.4.7)
 
-1. Select your logo. Object > Pattern > Make. The Pattern Options panel opens
-2. Tile Type: **Brick by Row**. It staggers each row, like bricks
-3. Change Width and Height to add space between the copies
-4. Click **Done** at the top. Your pattern is now in the Swatches panel
-5. Draw a rectangle 1080 x 1080 px and fill it with the pattern
-6. Make the pattern smaller: Object > Transform > Scale, check only **Transform Patterns**
-7. Try it with a background color behind it
+- Your animal logo, as one shape
+- A 1080 x 1080 square filled with a pattern made from your logo
+- A circle badge with your logo and text on a path
+- PNGs of the pattern and the badge, and an SVG of the badge
 
-**Challenge:** add a second small shape to the pattern, like a dot or a star, between the animals.
+## Part 1: Pattern (7.4.2, 7.4.4)
 
-## Friday: a badge with text on a path (7.4.4, 7.5.3)
+1. Select your logo. Object > Pattern > Make. Tile Type: Brick by Row
+2. Make Width and Height bigger than the logo to add space. Click Done
+3. Fill a 1080 x 1080 square with your Light swatch, copy it in front, and fill the copy with the pattern
+4. Too big? Object > Transform > Scale, only Transform Patterns checked
 
-1. Ellipse tool, hold Shift: a big circle for the outside of the badge. Copy it smaller for the ring
-2. Put your logo in the middle
-3. Draw one more circle where the text should sit
-4. Click and hold the Type tool and pick **Type on a Path**. Click the edge of that circle and type a name
-   for your team, club, or brand
-5. Drag the bracket at the start of the text to slide it to the top
-6. Add a second line at the bottom, like "EST. 2026". Type > Type on a Path > Type on a Path Options >
-   Flip, so it reads the right way
-7. Character panel: change the tracking (the letter spacing) so the letters are even
-8. Export: File > Export > Export As, PNG. Then again as SVG
+## Part 2: Badge (7.4.4, 7.5.3)
+
+5. A 1000 x 1000 px circle. Offset Path from it three times: -30, -50, -200 px. Align all to center
+6. Shape Builder: Alt-click the thin gap band and the center to delete them. Fill the rings Dark
+7. Put your logo in the middle and center it
+8. A circle in the middle of the thick ring. Type on a Path: click its edge and type a name
+9. Paragraph panel Align Center, slide the start bracket to center it on top. Raise the tracking
+10. Copy the text circle. Type the bottom line, then Type on a Path Options: Flip
+11. Export PNGs and the SVG. Name them LastName_Pattern.png, LastName_Badge.png, LastName_Badge.svg
 
 ## Notes (7.4.2, 7.5.3, 7.4.7)
 
-1. What did you change in Pattern Options to make your pattern look good?
+1. What are your 2 colors, and why do they work together?
 2. What does tracking change? What did you set it to?
 3. When would you use the PNG of your badge, and when the SVG?
 
-## Turn in
-
-- A screenshot of your pattern filling the square
-- Your badge as a PNG
-- The three notes answers
-
 ## Graded on
 
-A working pattern swatch made from your logo, a badge with your logo and text on a path, both exports, and
-the notes.
+All four kit pieces in exactly 2 colors, a working pattern swatch, text on a path that reads the right way top
+and bottom, correct exports, and the notes.
