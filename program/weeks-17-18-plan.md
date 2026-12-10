@@ -130,7 +130,7 @@ Due dates on Classroom:
 |---|---|---|---|
 | Design Techniques | Mon Dec 7 (given) | `courses/design-techniques/planning/week-17/quiz.md` with `quiz-images/` | `week-16/handouts/quiz-review-guide.md` |
 | Unmanned Aircraft Systems | Fri Dec 11 | `courses/aviation-uas/planning/week-17/quiz.csv` (20) | `week-17/handouts/quiz-study-guide.md`, posted Wed |
-| Video & Sound | Fri Dec 11 (may move) | `courses/video-and-sound/planning/week-17/quiz.csv` (20) | None. The Thursday slides list the topics |
+| Video & Sound | Fri Dec 11 (may move) | `courses/video-and-sound/planning/week-17/quiz.csv` (20) | `week-17/handouts/quiz-study-guide.md` |
 | Middle School CS | Fri Dec 11 | `courses/middle-school-cs/planning/week-17/quiz.csv` (20) | None. The Thursday "Finish Line" slide lists the parts |
 
 Import steps: `program/quizzes/README.md`.
