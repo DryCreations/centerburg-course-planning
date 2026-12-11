@@ -2,8 +2,18 @@
 
 **Middle School CS | Sim Lab | Dec 14 to 18 | Due Friday, Dec 18**
 
-Design and build a game in Sim Lab, from scratch. It can be anything: mini golf, a maze you tilt, a claw
-machine, a target game, a race. Someone else has to be able to play it.
+Design and build a game in Sim Lab, from scratch. It needs a goal, and keyboard controls so someone else
+can play it. Done with your Marble Contraption? You can start Friday, Dec 11.
+
+**Ideas:** a fully playable air hockey table, a basketball launcher, a new pinball machine, mini golf, a
+claw machine, a maze you tilt. Or your own idea.
+
+**Must have:**
+
+- **A goal,** so the player knows how to win
+- **Keyboard controls,** so someone else can play it
+- **Code that uses events** (when a key is pressed, when a sensor detects something)
+- **At least 3 motors**
 
 Name your design `LastName_MyGame`.
 
@@ -47,6 +57,6 @@ Your answers above, a screenshot, and your Tinkercad link.
 ## Graded on
 
 - **Plan:** the goal, rules, controls, and a sketch
-- **Build:** a game someone else can play, with at least one thing the player controls and a way to win
-- **Code:** at least one sensor or key press that makes something happen
+- **Build:** a game someone else can play, with a goal, keyboard controls, and at least 3 motors
+- **Code:** events that make things happen (key presses, sensors)
 - **Playtest:** one change you made from your partner's feedback

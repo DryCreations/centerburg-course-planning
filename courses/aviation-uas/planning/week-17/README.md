@@ -1,6 +1,6 @@
 # UAS Week 17: Start Here
 
-Missed-question review, tricky topics, waypoint flying Thursday, practice test Friday.
+Missed-question review, tricky topics, waypoint flying Thursday, Part 107-style quiz Friday.
 
 | File | Who | What |
 |---|---|---|
@@ -13,6 +13,7 @@ Missed-question review, tricky topics, waypoint flying Thursday, practice test F
 | `handouts/quiz-study-guide.md` | **Post Wednesday** | Study guide for Friday's quiz |
 | `slides/uas-thursday-dec-10.pptx` | **Thursday** | Finish the plan, DJI Fly waypoint setup, fly, safety, rain plan |
 | `quiz.csv` | You | Friday's quiz for the Apps Script import |
+| `quiz-supplement-pages.pdf` | **Post Friday** | The 13 supplement pages the quiz uses (Legend 1, Figures 2, 8, 12, 15, 20–26, 31) |
 | `handouts/waypoint-mission-plan.md` | **Post Wednesday** | Each team plans its waypoint mission |
-| `quiz.md` | You | Friday's 20-question practice test with answer key |
+| `quiz.md` | You | Friday's 20-question Part 107-style quiz with answer key and reasons |
 | `slides/images/` | You | Chart crops from the students' screenshots, used in Monday's slides |

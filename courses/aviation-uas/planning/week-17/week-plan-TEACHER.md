@@ -8,7 +8,7 @@
 | **Tue** | **Review Monday's On Your Own, then weather and performance:** a quick METAR refresher, then load factor (Fig 2) and density altitude (Fig 8) taught step by step | 7.11.4, 7.11.11, 7.11.10 |
 | **Wed** | **Plan a waypoint mission** indoors, so Thursday is all flying | 7.11.7, 7.11.5, 7.11.14 |
 | **Thu** | **Fly the waypoint missions** outside. Two Mavic 3 Classics, two teams | 7.11.18, 7.12.2, 7.12.3 |
-| **Fri** | **Quiz** (`quiz.md`, 20 questions, study guide posted Wednesday), then update miss lists | Mixed |
+| **Fri** | **Quiz**, Part 107 style (`quiz.csv`, 20 figure questions, students open `quiz-supplement-pages.pdf`), then update miss lists | Mixed |
 
 Files: Monday's UAS slides are `slides/uas-monday-dec-7.pptx` (UAS only). Chart crops from the students' screenshots
 are in `slides/images/`. Student worksheets: `handouts/finding-it-in-the-supplement.md` (Monday) and
@@ -195,7 +195,15 @@ direct supervision.
 **Rain plan:** drones on the table, props off. Each team builds and saves its route in DJI Fly by tapping
 the map, then walks through it waypoint by waypoint. Then 107ready.
 
-## Friday: practice test
+## Friday: quiz, Part 107 style
 
-`quiz.md`: 20 questions, 3 choices each like the real test. About half charts, half the Tuesday topics.
-Put it in Google Forms, then students add every miss to their miss list.
+**Import:** `quiz.csv` with the Apps Script. **Students open:** `quiz-supplement-pages.pdf` (13 pages: Legend
+1 and Figures 2, 8, 12, 15, 20–26, 31, the same page numbers as the full supplement). Post it in Classroom
+before class, or have them use the full supplement if the posted copy will not open.
+
+**Run it like the real test:** plain text questions, each one starting "(Refer to FAA-CT-8080-2H, Figure
+X.)". No notes, no study guide, supplement only. Every question is a figure question, so it leans on what
+Monday and Tuesday drilled: airspace, special use airspace, airport data, METAR and TAF, load factor,
+density altitude, and the Chart Supplement. Answer key and the reason for each answer: `quiz.md`.
+
+**After:** students add every miss to their miss list, with the figure and the rule they missed.
