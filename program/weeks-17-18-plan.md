@@ -64,9 +64,9 @@ docs, a chart of the day, or a short Gimkit. Then the day's activity.
 | **Wed** | **Plan a waypoint mission** (`handouts/waypoint-mission-plan.md`), indoors |
 | **Thu** | **Fly the waypoint missions** on the two Mavic 3 Classics. Rain plan: build routes in DJI Fly, props off |
 | **Fri** | **Quiz, Part 107 style** (`week-17/quiz.csv`, 20 figure questions). Students open `week-17/quiz-supplement-pages.pdf`. Then update miss lists |
-| **Mon Dec 14** | **Quiz review:** results by concept (class average 64%), walk through the most-missed, then the Quiz Review handout. `week-18/slides/uas-monday-dec-14.pptx` |
-| **Tue** | Chart bell ringer. **Waypoint Mission 2:** two changes per team, edited indoors (`week-18/handouts/waypoint-mission-2.md`) |
-| **Wed** | **Fly Mission 2** (moved up: Thursday looks like rain) |
+| **Mon Dec 14** | **Quiz review, follow along:** question, zoom, answer, practice for six topics (class average 64%). Sheet `week-18/handouts/quiz-review-follow-along.md` matches the board 1:1 |
+| **Tue** | **Plan a waypoint shot** to record: Part 107 limits, shot types, build in DJI Fly (`week-18/handouts/waypoint-shot-plan.md`) |
+| **Wed** | **Fly and record the shot** (moved up: Thursday looks like rain) |
 | **Thu** | Rain day: chart stations in pairs, finish the review handout |
 | **Fri** | Backup flight day, or review. Everything turned in |
 

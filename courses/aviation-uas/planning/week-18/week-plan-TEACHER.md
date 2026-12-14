@@ -32,46 +32,46 @@ Strong: Q11 RP 17 (8 of 8), Q4, Q5, Q7, Q14 (7 of 8).
 
 ## The week
 
-| Day | Plan | Slides | Handout |
+| Day | Plan | Slides | Sheet |
 |---|---|---|---|
-| **Mon** | Results chart, then one slide per most-missed concept (question, rule, trap; answers in the notes). Breakout: Quiz Review handout. Check answers in the last 10 minutes | `slides/uas-monday-dec-14.pptx` | `handouts/quiz-review-practice.md` |
-| **Tue** | Bell ringer: Air Park-Dallas airport data (Figure 25). Waypoint Mission 2: two changes per team, edited indoors with props off, saved in DJI Fly | `slides/uas-tuesday-dec-15.pptx` | `handouts/waypoint-mission-2.md` |
-| **Wed** | **Fly Mission 2** if it is dry. Go/no-go, before-takeoff check, each team flies. Others observe or work the review handout | `slides/uas-wednesday-dec-16.pptx` | Mission 2, questions 9 and 10 |
-| **Thu** | **Rain day.** Chart stations in pairs: 8 questions on the screen (answers in the speaker notes). Finish the review handout | `slides/uas-thursday-dec-17.pptx` | |
-| **Fri** | **Backup flight** for teams that missed Wednesday, or one more flight with a new change. Rain: the stations and review. Everything turned in | `slides/uas-friday-dec-18.pptx` | |
+| **Mon** | Almost all follow-along review. For each topic: the quiz question alone (partners discuss), a full-screen zoom of the figure, the answer with why, remember, and the trap, then practice on the same idea and a check slide. Six topics, 21 numbered items, #22 to wrap up | `slides/uas-monday-dec-14.pptx` | `handouts/quiz-review-follow-along.md` (numbers match the board 1:1) |
+| **Tue** | Plan a waypoint shot: the Part 107 rules that still apply (always in sight, under 400 ft, not over people), what makes a good shot, four shot types (reveal, pull-back, flyover, arc), build it in DJI Fly with props off, show me | `slides/uas-tuesday-dec-15.pptx` | `handouts/waypoint-shot-plan.md` |
+| **Wed** | **Fly and record the shot** if it is dry. Go/no-go, before-takeoff check, each team flies | `slides/uas-wednesday-dec-16.pptx` | Shot plan, question 15 |
+| **Thu** | **Rain day.** Chart stations in pairs (answers in the speaker notes) | `slides/uas-thursday-dec-17.pptx` | |
+| **Fri** | **Backup flight** or a second take. Rain: clips and stations. Everything turned in | `slides/uas-friday-dec-18.pptx` | |
 
-**DJI Fly note (same as last week):** waypoint menus were not verified for the Mavic 3 Classic here. It needs
-current firmware and DJI Fly. Walk through the edit screen on the projector Tuesday before teams start.
+**Monday pacing (about 40 minutes without the optional items):** items #3, #6, #12, #15, #17, and #21 are
+marked Optional on the board and the sheet. Skip them if you are short on time. Students can finish them
+later. Speaker notes have each answer.
 
-## Quiz Review handout: answer key
+**Quiz Q6 note:** Friday's Q6 option B (2,500 ft AGL) was also roughly true (4,200 - 1,716 = 2,484). Nobody
+picked it (all four misses chose 4,200 ft AGL), so no regrade is needed. Today's version uses 1,200 ft AGL
+instead.
 
-Part 1 is each student's own corrections.
+**DJI Fly note:** waypoint menus were not verified for the Mavic 3 Classic here. It needs current firmware.
+Demo the edit screen on the projector Tuesday before teams start.
 
-| Q | Answer | Q | Answer | Q | Answer | Q | Answer |
-|---|---|---|---|---|---|---|---|
-| 2 | B | 7 | A | 12 | A | 17 | A |
-| 3 | B | 8 | C | 13 | A | 18 | B |
-| 4 | C | 9 | A | 14 | B | 19 | C |
-| 5 | A | 10 | B | 15 | B | 20 | A |
-| 6 | B | 11 | C | 16 | C | | |
+## Follow Along sheet: answer key (board numbers)
 
-**Why:**
-
-- **2:** VR = VFR, 4 digits = every segment at or below 1,500 ft AGL
-- **3:** IR678 has 3 digits. VR97-1059 has 4
-- **4:** MOA: no permission needed
-- **5, 6:** the dashed Class D boxes, [30] at Addison and [29] at McKinney, are MSL
-- **7:** 110 over 30 = 3,000 to 11,000 ft MSL
-- **8:** the number in parentheses is the height above the ground
-- **9:** SFC = the Class B reaches the ground: ATC authorization
-- **10:** ground there is a few hundred feet MSL, so 300 ft AGL is far below the 4,000 ft MSL floor
-- **11:** SCT007 and SCT250 are scattered layers. No BKN or OVC, so no ceiling
-- **12:** 11012G18KT
-- **13:** 1900Z is before the PROB40 window and the FM line, so the first line applies: BKN030
-- **14:** FM122200 33015G20KT P6SM BKN015 OVC025
-- **15:** TEMPO 0513/0516 1 1/2SM BR
-- **16:** 30.30 = minus 348. 3,165 - 348 = 2,817
-- **17:** 29.80 = plus 112, so pressure altitude is 2,000 ft. 32 C at 2,000 ft reads about 4,400 on the graph
-- **18:** 20 x 2.0 = 40 lb
-- **19:** CTAF/UNICOM 122.8
-- **20:** "RWY 01 ... Rgt tfc"
+- **1: C.** The number in the dashed box, [42], is the Class D ceiling; Add two zeros: 4,200 ft; Chart altitudes are MSL
+- **2: A.** The Addison box says [30]: 3,000 ft MSL
+- **3 (optional): C.** The number in parentheses is AGL. 2,447 is the top in MSL
+- **4: B.** SFC means the surface: this Class B reaches the ground; Any drone flight in Class B needs ATC authorization; Staying under 400 ft does not change that
+- **5: B.** The ground near area 7 is about 650 ft MSL (959 (312) puts it near 647), so 300 ft AGL is about 950 ft MSL, far below the 4,000 ft floor
+- **6 (optional): A.** Floor 3,000, ceiling 11,000, both MSL
+- **7: C.** IR = IFR. VR = VFR; 3 digits = at least one segment above 1,500 ft AGL; 4 digits = every segment at or below 1,500 ft AGL
+- **8: B.** VR = VFR. 1059 has 4 digits, so every segment stays at or below 1,500 ft AGL
+- **9: B.** Read the magenta note: Bulldog C excludes 1,500 ft AGL and below; So at 300 ft you are under it; And no MOA ever needs permission
+- **10: C.** MOAs never need permission. Active means military jets may be there, so be careful
+- **11: C.** OVC007: overcast at 007 hundred = 700 ft AGL; The lowest BKN or OVC layer is the ceiling; RMK RAB35: rain Began at 35 past the hour
+- **12 (optional): C.** SCT007 and SCT250 are scattered layers. No BKN or OVC means no ceiling
+- **13: B.** PROB40 1220/1222: a 40% chance, the 12th, 2000Z to 2200Z; 1SM TSRA OVC008CB: 1 mile, thunderstorms and rain; The 330 wind starts later, FM122200
+- **14: A.** 1900Z is before the PROB40 and FM lines, so the first line applies: BKN030
+- **15 (optional): B.** TEMPO 0513/0516 1 1/2SM BR: temporarily 1 1/2 miles in mist
+- **16: B.** Step 1, the table: 30.10 = minus 165. 1,165 - 165 = 1,000 ft pressure altitude; Step 2, the graph: 30 C, up to the 1,000 ft line, then left: about 3,000 ft
+- **17 (optional): C.** 30.30 = minus 348. 3,165 - 348 = 2,817 ft
+- **18: A.** 29.80 = plus 112, so pressure altitude is 2,000 ft. 32 C at 2,000 ft reads about 4,400 ft
+- **19: A.** Under RWY 01: "Rgt tfc" = right traffic; 122.8 is the CTAF/UNICOM: no full-time tower; Birds: October and November only
+- **20: C.** CTAF/UNICOM 122.8. 135.075 is the AWOS, 132.1 is Spokane Approach
+- **21 (optional): B.** RWY 05-23: H7400X100. 2,320 is the field elevation
+- **22:** their own reflection
