@@ -96,30 +96,30 @@ im=Image.new("RGB",(1200*K,800*K),WH); d=ImageDraw.Draw(im)
 def mini(x,good):
     w,h=420*K,650*K; y=40*K
     d.rectangle([x,y,x+w,y+h],fill=N)
-    lines=["POLAR PLUNGE","Saturday, January 16","10 AM","Lakeside Aquatic Center","Cold Front Swim Club"]
+    lines=["PENGUIN PARADE","Saturdays in January","11 AM","Penguin Plaza","Harbor Point Zoo"]
     if not good:
         for i,l in enumerate(lines): text(d,(x+w/2,y+90*K+i*110*K),l,F("Bold",36*K),I,"ma")
     else:
-        f=fit("PLUNGE",w-50*K,"Black",200*K); text(d,(x+w/2,y+40*K),"POLAR",f,I,"ma"); text(d,(x+w/2,y+130*K),"PLUNGE",f,I,"ma")
+        f=fit("PENGUIN",w-50*K,"Black",200*K); text(d,(x+w/2,y+40*K),"PENGUIN",f,I,"ma"); text(d,(x+w/2,y+130*K),"PARADE",f,I,"ma")
         blend(d,(x+w/2,y+380*K,150*K,N),(x+w/2,y+380*K,50*K,I),6)
-        text(d,(x+w/2,y+540*K),"Saturday, January 16  |  10 AM",F("Bold",24*K),I,"ma")
-        text(d,(x+w/2,y+575*K),"Lakeside Aquatic Center. Hosted by Cold Front Swim Club.",S("Regular",20*K),I,"ma")
+        text(d,(x+w/2,y+540*K),"Saturdays in January  |  11 AM",F("Bold",24*K),I,"ma")
+        text(d,(x+w/2,y+575*K),"Penguin Plaza. Hosted by Harbor Point Zoo.",S("Regular",20*K),I,"ma")
     text(d,(x+w/2,y+h+30*K),"No hierarchy" if not good else "Clear hierarchy",F("Bold",34*K),NV,"ma")
 mini(110*K,False); mini(670*K,True)
 fin(im,"hierarchy-before-after.png")
 
 # ---------- Anatomy: labeled poster ----------
-po=Image.open(OUT+"example-polar-plunge.png").resize((780,1206),Image.LANCZOS)
+po=Image.open(OUT+"example-penguin-parade.png").resize((780,1206),Image.LANCZOS)
 AW,AH=1500,1300
 im=Image.new("RGB",(AW,AH),WH); im.paste(po,(40,47)); d=ImageDraw.Draw(im)
 sc=780/1100; X0,Y0=40,47
-PX=[(640,170),(1010,560),(660,1450),(680,1513),(800,1560),(570,1608),(1000,1560)]
+PX=[(700,170),(1010,560),(560,1450),(770,1513),(880,1560),(480,1608),(1000,1560)]
 labs=[(0,"1  Event name","The biggest thing, read first"),
       (0,"2  Focal point","Blend, pattern, or clipped photo"),
       (0,"3  When","Day, date, and time"),
       (0,"4  Where","A place name and an address"),
       (0,"5  One detail","Cost, what to bring, or why"),
-      (0,"6  Host","Your company's real name"),
+      (0,"6  Host","Your zoo or shelter's real name"),
       (0,"7  Your logo","Same spot on every poster")]
 ly=[110,330,700,820,940,1060,1180]
 for (py,t,sub),y,(qx,qy) in zip(labs,ly,PX):
@@ -133,7 +133,7 @@ CW,CH=900*K,560*K
 lay=Image.new("RGB",(CW,CH),WH); dl=ImageDraw.Draw(lay)
 blend(dl,(450*K,280*K,520*K,NV),(450*K,280*K,40*K,IC),14)
 mask=Image.new("L",(CW,CH),0); dm=ImageDraw.Draw(mask)
-fT=F("Black",300*K); dm.text((450*K,290*K),"PLUNGE",font=fit("PLUNGE",CW-80*K,"Black",320*K),fill=255,anchor="mm")
+fT=F("Black",300*K); dm.text((450*K,290*K),"PARADE",font=fit("PARADE",CW-80*K,"Black",320*K),fill=255,anchor="mm")
 im=Image.new("RGB",(CW,CH),WH); im.paste(lay,(0,0),mask); fin(im,"clip-into-text.png")
 
 # ---------- Edit a blend ----------
@@ -161,7 +161,7 @@ def pat(name,kind):
         p=pfill(x1-x0,y1-y0,cell,lh); im.paste(p,(x0,y0))
         if kind==4:
             d.rectangle([x0,y0+250*K,x1,y1],fill=N)
-            text(d,(x0+25*K,y0+280*K),"LEARN TO",F("Black",64*K),I); text(d,(x0+25*K,y0+350*K),"SWIM",F("Black",100*K),I)
+            text(d,(x0+25*K,y0+280*K),"ZOO WINTER",F("Black",56*K),I); text(d,(x0+25*K,y0+345*K),"CAMP",F("Black",100*K),I)
     fin(im,name)
 pat("pattern-1-rectangle.png",1); pat("pattern-2-filled.png",2); pat("pattern-3-scaled.png",3); pat("pattern-4-panel.png",4)
 
@@ -176,10 +176,10 @@ def photo_step(name,kind):
     if kind<=3:
         im.paste(ph,(70*K,40*K))
         if kind==3:
-            d.text((450*K,280*K),"DIVE",font=f,fill=None,stroke_width=4*K,stroke_fill=RED,anchor="mm")
+            d.text((450*K,280*K),"SEA",font=f,fill=None,stroke_width=4*K,stroke_fill=RED,anchor="mm")
     else:
         bg=Image.new("RGB",(SW,SH),N); lay=Image.new("RGB",(SW,SH),N); lay.paste(ph,(70*K,40*K))
-        m=Image.new("L",(SW,SH),0); ImageDraw.Draw(m).text((450*K,280*K),"DIVE",font=f,fill=255,anchor="mm")
+        m=Image.new("L",(SW,SH),0); ImageDraw.Draw(m).text((450*K,280*K),"SEA",font=f,fill=255,anchor="mm")
         bg.paste(lay,(0,0),m); im=bg
     fin(im,name)
 from PIL import ImageEnhance

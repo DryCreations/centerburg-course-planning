@@ -44,6 +44,11 @@ those three **opens with one slide holding both the standards and the agenda.**
   near the top, with each section labeled by the standard it serves.
 - **Quote the exact text.** Not a paraphrase.
 
+## Keyboard shortcuts
+
+**Students use Macs.** Write every shortcut for Mac: Cmd, Option, Shift, Control (for example
+`Option+Cmd+B`, `Shift+Cmd+O`, `Cmd+7`). Do not give Windows Ctrl or Alt versions.
+
 ## Worksheets
 
 **Keep them short.** A worksheet that takes three days should still be scannable in one screen of
