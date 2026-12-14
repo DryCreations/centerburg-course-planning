@@ -1,7 +1,9 @@
-# Video & Sound Quiz: Multicam Editing and Sync
+# Video & Sound Quiz: Multicam and Review (Monday Dec 14)
 
-**Teacher-only file.** 20 multiple-choice questions, 1 point each. For Google Forms: copy each question and
-its four choices. No images needed. The answer key is at the bottom.
+**Teacher-only file.** 20 multiple-choice questions, 1 point each. Questions 1 to 13 cover the multicam
+music video. Questions 14 to 20 review earlier units. No question depends on a specific editing app: students
+may have used CapCut, Premiere, or anything else. The answer key is at the bottom. `quiz.csv` is the same quiz
+for the Apps Script import.
 
 ---
 
@@ -9,142 +11,142 @@ its four choices. No images needed. The answer key is at the bottom.
 
 - A. A take
 - B. An angle
-- C. A bin
-- D. A sequence
+- C. A sequence
+- D. A transition
 
 **2.** In a music video, what is the master audio?
 
-- A. The sound from the closest camera
-- B. The loudest camera track
-- C. The song file itself
-- D. The audio from the slate
+- A. The song file that plays under the whole video
+- B. Whichever camera recorded the loudest sound
+- C. The audio from the camera closest to the singer
+- D. A narration track recorded after the shoot
 
-**3.** Each camera recorded sound with its built-in mic. What is that sound used for?
+**3.** Each camera's built-in mic recorded sound during the shoot. What is that sound used for?
 
-- A. Lining up the clips, then it gets muted
-- B. The final soundtrack that plays in the video
-- C. Adding an echo on purpose
-- D. Making the song louder
+- A. It replaces the song during the chorus
+- B. It adds crowd noise under the final mix
+- C. Lining up the clips, then it gets muted
+- D. It is exported as a separate audio file
 
-**4.** You hear an echo when you play back your edit. What is the most likely cause?
+**4.** You play back your edit and hear an echo. What is the most likely cause?
 
-- A. The song is clipping above 0 dB on the meter
-- B. The sequence is 1080p
-- C. A clip is on V2
-- D. A camera audio track is not muted
+- A. The export used the wrong frame rate
+- B. The song was accidentally imported into the project twice
+- C. The video clips are slightly out of focus
+- D. Camera audio is still playing under the song
 
-**5.** You have a clip on V1 and a different clip on V2 at the same time. Which one shows in the Program
-monitor?
+**5.** Why does someone clap once at the start of every take?
 
-- A. The clip on V1
-- B. The clip on V2
-- C. Both, split in half
-- D. Whichever was imported first
+- A. It gives every camera one sharp sound to sync to
+- B. It tells the performer that the song is starting now
+- C. It lets the camera set its white balance for the room
+- D. It wakes up the microphones so they start recording
 
-**6.** Which panel holds all the files you imported, organized in bins?
+**6.** You are syncing clips by looking at their audio waveforms. What do you line up?
 
-- A. The Project panel
-- B. The Program monitor
-- C. The Source monitor
-- D. The Timeline
+- A. The first frame of each clip
+- B. The same sharp peak in each one
+- C. The loudest part of the whole song
+- D. The end of each clip with the song
 
-**7.** Someone claps once at the start of each take. Why?
+**7.** A camera clip is in sync at the start of the song but late by the end. What is that called?
 
-- A. To tell the performers it is time to start singing
-- B. To test the camera's battery
-- C. To make a sync point every camera records
-- D. To set the white balance
+- A. Clipping
+- B. A jump cut
+- C. Drift
+- D. Coverage
 
-**8.** You are syncing by eye on the timeline. What do you line up?
+**8.** Your clips line up perfectly, but on the wrong chorus. How do you avoid that mistake?
 
-- A. The very first frame of every clip in the sequence
-- B. The same peak in each waveform
-- C. The clip names
-- D. The end of each clip
+- A. Make the song louder before syncing
+- B. Zoom out on the timeline until all the waveforms look the same
+- C. Sync only the first ten seconds of each clip
+- D. Check that the lyrics match the singer's mouth
 
-**9.** A clip is in sync at the start of the song but is late by the end. What is that called?
+**9.** The chorus hits and you want the biggest impact. Which shot is the usual choice?
 
-- A. Drift
-- B. Clipping
-- C. Coverage
+- A. A close-up
+- B. An extreme wide of the empty room
+- C. A shot of the floor before the take
+- D. A black screen with no picture at all
+
+**10.** A shot of the crowd clapping is cut in between performance shots. What is it called?
+
+- A. An establishing shot
+- B. A two-shot
+- C. A jump cut
 - D. A cutaway
 
-**10.** Your clips are perfectly lined up, but on the wrong chorus. How do you avoid that mistake?
+**11.** Two video clips are stacked at the same moment on the timeline. Which one does the viewer see?
 
-- A. Turn up the scratch audio until you can hear every word clearly
-- B. Export at a higher frame rate
-- C. Use the Razor tool on every beat
-- D. Check the lyrics, not just the waveform
+- A. The clip on the higher layer
+- B. The clip that was imported into the project first
+- C. The clip on the lower layer, under the other one
+- D. Both clips, split side by side on the screen
 
-**11.** Which tool cuts a clip into two pieces on the timeline?
+**12.** Where should the finished song peak on the audio meter?
 
-- A. Selection tool (V)
-- B. Hand tool (H)
-- C. Razor tool (C)
-- D. Zoom tool (Z)
+- A. Above 0 dB, so it sounds loud online
+- B. Around -12 to -6 dB
+- C. Exactly 0 dB the whole time
+- D. Around -40 dB, so it never distorts
 
-**12.** Why lock the master audio track while you edit?
+**13.** Your music video is finished and you want to share it online. Which export fits best?
 
-- A. So it cannot get moved out of sync
-- B. So it plays louder than the camera audio in the mix
-- C. So it exports as a separate file
-- D. So the camera audio mutes too
+- A. An uncompressed file, as large as possible
+- B. A single still image of the best frame
+- C. An MP4 using H.264
+- D. An audio-only file of the song
 
-**13.** The chorus hits and you want the biggest impact. Which shot is the usual choice?
+**14.** You are recording video at 24 frames per second. Which shutter speed follows the 180 degree rule?
 
-- A. A wide shot of the whole room
-- B. A close-up of the performer
-- C. A shot of the floor
-- D. A black screen
+- A. 1/24
+- B. 1/100
+- C. 1/200
+- D. 1/50
 
-**14.** Where should the finished song land on the audio meter?
+**15.** You film indoors under warm tungsten lights without fixing the white balance. How does the video look?
 
-- A. Right at 0 dB
-- B. Around -40 dB
-- C. Around -12 to -6 dB
-- D. Above 0 dB, as loud as possible
+- A. Too orange
+- B. Too blue and cold, like open shade outside
+- C. Too green, like old fluorescent office lights
+- D. Perfectly neutral, since cameras always correct it
 
-**15.** Your video is done and you want to share it online. Which export setting fits?
+**16.** You hear a crowd cheering a moment before the picture cuts to the stadium. What kind of edit is this?
 
-- A. H.264, 1080p
-- B. WAV, audio only
-- C. A still image
-- D. The Premiere project file
+- A. An L-cut
+- B. A J-cut
+- C. A match cut
+- D. A dissolve
 
-**16.** You want to flag every chorus on the timeline so you can find it fast. What do you add?
+**17.** You make two shots of the same room match, then give the whole scene a cold blue look. In order, what
+did you do?
 
-- A. A marker
-- B. A new sequence
-- C. A bin
-- D. A transition
+- A. Color grading, then color correction
+- B. White balance, then exposure, then cropping
+- C. Color correction, then color grading
+- D. Sharpening, then noise reduction, then a filter
 
-**17.** A shot of the crowd clapping is dropped in between performance shots. What is it called?
+**18.** Why record 30 seconds of room tone on location?
 
-- A. Master audio
-- B. A cutaway, or B-roll
-- C. Scratch audio
-- D. A sync point for lining up all the cameras
+- A. To fill gaps in the dialogue so the sound does not drop out
+- B. To test whether the camera battery will last the whole shoot
+- C. To replace the music when the song is too loud
+- D. To check that the lights do not make any noise
 
-**18.** You want to move a camera's video without moving its audio. What do you do first?
+**19.** What does a storyboard show that a script cannot?
 
-- A. Lock the video track
-- B. Mute the audio track
-- C. Unlink the clip
-- D. Export the clip
+- A. The exact words every actor says
+- B. The cost of renting every location
+- C. The music, sound effects, and voiceover for each scene
+- D. What each shot looks like, including framing
 
-**19.** You select all your camera clips and the song. Which Premiere Pro command lines them up by sound?
+**20.** A cup is in the actor's right hand in one shot and the left hand in the next. What broke?
 
-- A. Ripple Delete
-- B. Nest
-- C. Scene Edit Detection on every camera clip
-- D. Synchronize, by audio
-
-**20.** A clip is only 2 frames out of sync. What is the best fix?
-
-- A. Nudge the clip one frame at a time
-- B. Re-record the whole song
-- C. Change the whole sequence to 60 frames per second
-- D. Turn up the camera audio
+- A. Continuity
+- B. The 180 degree rule
+- C. White balance
+- D. Headroom
 
 ---
 
@@ -152,10 +154,14 @@ monitor?
 
 | Q | Answer | Q | Answer | Q | Answer | Q | Answer |
 |---|---|---|---|---|---|---|---|
-| 1 | B | 6 | A | 11 | C | 16 | A |
-| 2 | C | 7 | C | 12 | A | 17 | B |
-| 3 | A | 8 | B | 13 | B | 18 | C |
-| 4 | D | 9 | A | 14 | C | 19 | D |
-| 5 | B | 10 | D | 15 | A | 20 | A |
+| 1 | B | 6 | B | 11 | A | 16 | B |
+| 2 | A | 7 | C | 12 | B | 17 | C |
+| 3 | C | 8 | D | 13 | C | 18 | A |
+| 4 | D | 9 | A | 14 | D | 19 | D |
+| 5 | A | 10 | D | 15 | A | 20 | A |
 
-**Answer spread:** A 7, B 5, C 5, D 3. The CSV for Google Forms is `quiz.csv`.
+**Answer spread:** A 6, B 5, C 5, D 4.
+
+**Topics:** multicam words 1, 9, 10. Sound 2, 3, 4, 12. Syncing 5 to 8. Layers 11. Export 13. Review: the
+180 degree rule 14, white balance 15, J-cuts 16, correction and grading 17, room tone 18, storyboards 19,
+continuity 20.

@@ -140,7 +140,7 @@ Due dates on Classroom:
 |---|---|---|---|
 | Design Techniques | Mon Dec 7 (given) | `courses/design-techniques/planning/week-17/quiz.md` with `quiz-images/` | `week-16/handouts/quiz-review-guide.md` |
 | Unmanned Aircraft Systems | Fri Dec 11 | `courses/aviation-uas/planning/week-17/quiz.csv` (20, Part 107 style). Students open `quiz-supplement-pages.pdf` | `week-17/handouts/quiz-study-guide.md`, posted Wed |
-| Video & Sound | **Mon Dec 14** (moved) | `courses/video-and-sound/planning/week-17/quiz.csv` (20) | `week-17/handouts/quiz-study-guide.md`, `multicam-review-activity.md`, Gimkit `gimkit-review.csv` |
+| Video & Sound | **Mon Dec 14** (moved) | `courses/video-and-sound/planning/week-17/quiz.csv` (20: multicam plus review, app-neutral) | `week-17/handouts/quiz-study-guide.md`, `multicam-review-activity.md`, Gimkit `gimkit-review.csv` |
 | Middle School CS | When you choose (not Friday's sub day) | `courses/middle-school-cs/planning/week-17/quiz.csv` (20) | None. The Thursday "Finish Line" slide lists the parts |
 
 Import steps: `program/quizzes/README.md`.
