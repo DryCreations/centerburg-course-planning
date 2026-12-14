@@ -5,7 +5,7 @@ hold the weekly outlines until the dates are firm.
 
 | Class | Week 17 (Dec 7 to 11) | Week 18 (Dec 14 to 18) |
 |---|---|---|
-| **Design Techniques** | Quiz Monday. Shape Builder logo. Brand Kit: pattern and badge | **Event Poster with the Blend tool** (new tool), due Fri Dec 18 by the end of class |
+| **Design Techniques** | Quiz Monday. Shape Builder logo. Brand Kit: pattern and badge | **Event Poster Series**: 3 posters (blend, pattern, clipping mask), due Fri Dec 18 by the end of class |
 | **Video & Sound** | Finish the multicam video by Wednesday. Start the lip sync video: song approval and plan. Quiz moved to Mon Dec 14 | Quiz Monday. Record, sync, edit. **Lip sync video due Fri Dec 18** |
 | **Unmanned Aircraft Systems** | Missed-question review, tricky topics, waypoint flying Thursday, Part 107-style quiz Friday | GIS: Map Our Campus, practice tests |
 | **Middle School CS** | Marble Contraption using every Sim Lab part, quiz Friday | Design Your Own Game, due Fri Dec 18 |
@@ -25,11 +25,11 @@ Design sheet due after the quiz.
 | **Wed** | Keep building the Part 2 logo. Show `week-17/slides/dt-logo-ideas.pptx`: five animals, basic logo then details |
 | **Thu** | **Brand Kit:** pattern from your logo, then a badge with text on a path, exactly 2 colors. Slides `week-17/slides/dt-pattern-and-badge.pptx`, handout `pattern-and-badge.md` |
 | **Fri** | **Sub (2nd period).** Follow the Pattern and Badge slides, finalize, submit the Brand Kit by end of class: logo, pattern square, badge, PNG and SVG exports. Last assignment of the quarter starts Monday |
-| **Mon Dec 14** | **Event Poster** (`week-18/handouts/event-poster.md`). Present `week-18/slides/dt-event-poster-BOARD.pptx`, post `dt-event-poster-STEPS.pptx`. Real company name, event details, new tool: the **Blend tool** and clipping masks. Blend practice, 3 thumbnails (7.2.10, 7.4.8, 7.2.5) |
-| **Tue** | Print setup (Tabloid, CMYK, bleed), focal point blend, clipping mask, then type (7.4.10, 7.2.10, 7.5.2, 7.5.3) |
-| **Wed** | Draft JPG, partner review, revise (7.2.9) |
-| **Thu** | Export a print PDF and a web JPG under 1 MB (7.4.10, 7.4.9) |
-| **Fri** | **Due by the end of class.** Turn in, gallery walk, missing work. Rubric: `week-18/teacher-notes.md` |
+| **Mon Dec 14** | **Event Poster Series** (`week-18/handouts/event-poster.md`). Present `week-18/slides/dt-event-poster-BOARD.pptx`, post `dt-event-poster-STEPS.pptx`. Real company name, 3 events, thumbnails, then **Poster 1 with the Blend tool** (new) (7.2.10, 7.2.5, 7.4.8) |
+| **Tue** | **Poster 2 with the Brand Kit pattern swatch** (7.4.2, 7.5.2, 7.5.3) |
+| **Wed** | **Poster 3: a stock photo in a clipping mask** (new), then partner feedback (7.4.3, 7.4.8, 7.2.9) |
+| **Thu** | Revise. Export one print PDF and 3 web JPGs (7.4.10, 7.4.9) |
+| **Fri** | **All 3 due by the end of class.** Gallery walk, missing work. Rubric: `week-18/teacher-notes.md` |
 
 **Ready next:** the InDesign unit in `courses/design-techniques/planning/later-indesign/` for January.
 
