@@ -7,7 +7,7 @@ hold the weekly outlines until the dates are firm.
 |---|---|---|
 | **Design Techniques** | Quiz Monday. Shape Builder logo. Brand Kit: pattern and badge | **Event Poster Series** for a made-up zoo or shelter: 3 posters (blend, pattern, clipping mask), due Fri Dec 18 by the end of class |
 | **Video & Sound** | Finish the multicam video by Wednesday. Start the lip sync video: song approval and plan. Quiz moved to Mon Dec 14 | Quiz Monday. Record, sync, edit. **Lip sync video due Fri Dec 18** |
-| **Unmanned Aircraft Systems** | Missed-question review, tricky topics, waypoint flying Thursday, Part 107-style quiz Friday | GIS: Map Our Campus, practice tests |
+| **Unmanned Aircraft Systems** | Missed-question review, tricky topics, waypoint flying Thursday, Part 107-style quiz Friday | Quiz review, Waypoint Mission 2 (fly Wednesday, Friday backup), chart practice daily. GIS moves to January |
 | **Middle School CS** | Marble Contraption using every Sim Lab part, quiz Friday | Design Your Own Game, due Fri Dec 18 |
 | **Yearbook** | Keep building winter spreads and the final edit | Wed Dec 16: Final Edit, Photos (Submission 4), Winter Spread (Draft). Fri Dec 18: Photo Quality, Check in 4 |
 
@@ -64,11 +64,11 @@ docs, a chart of the day, or a short Gimkit. Then the day's activity.
 | **Wed** | **Plan a waypoint mission** (`handouts/waypoint-mission-plan.md`), indoors |
 | **Thu** | **Fly the waypoint missions** on the two Mavic 3 Classics. Rain plan: build routes in DJI Fly, props off |
 | **Fri** | **Quiz, Part 107 style** (`week-17/quiz.csv`, 20 figure questions). Students open `week-17/quiz-supplement-pages.pdf`. Then update miss lists |
-| **Mon Dec 14** | **GIS intro** (7.10.1 to 7.10.3): what GIS and remote sensing are. Tour Google Earth on the web: layers, measuring, elevation |
-| **Tue** | **Map Our Campus** in Google My Maps: takeoff zones, obstacles with heights (reuse Wednesday's waypoint plan), the airspace (7.10.4, 7.10.5) |
-| **Wed** | Finish the map. GIS concepts: vector vs raster data, elevation models (7.10.4 to 7.10.6) |
-| **Thu** | Share maps: two-minute walkthroughs (1.2.2) |
-| **Fri** | Practice test and review before break |
+| **Mon Dec 14** | **Quiz review:** results by concept (class average 64%), walk through the most-missed, then the Quiz Review handout. `week-18/slides/uas-monday-dec-14.pptx` |
+| **Tue** | Chart bell ringer. **Waypoint Mission 2:** two changes per team, edited indoors (`week-18/handouts/waypoint-mission-2.md`) |
+| **Wed** | **Fly Mission 2** (moved up: Thursday looks like rain) |
+| **Thu** | Rain day: chart stations in pairs, finish the review handout |
+| **Fri** | Backup flight day, or review. Everything turned in |
 
 **Tools (free, web-based):** Google Earth (<https://earth.google.com/web>) for imagery, measuring, and
 elevation. Google My Maps (<https://www.google.com/maps/d>) for map layers, shared to Classroom with
