@@ -10,6 +10,11 @@ clipping mask** with an animal photo (new). Due Friday Dec 18 by the end of clas
 real-sounding name (Harbor Point Zoo, Second Chance Pet Rescue) and every event detail: the event name, when,
 where with a street address, one detail, hosted by, and the logo in the same spot on all three.
 
+**No paper sketches this time** (short on time). Thumbnails would help, so suggest them, but they are not
+required or graded. Students start in Illustrator.
+
+**The board opener lists 4 standards** (7.4.8, 7.4.2, 7.4.3, 7.2.10). The full list is on the handout.
+
 **Monday starts with a follow-along.** Everyone opens a practice artboard, pastes in their logo and pattern
 (or a circle if the logo is not done), downloads `poster-blend/practice-photo-sea-turtle.jpg` from Classroom,
 and copies your clicks for four quick demos: a blend, a centered circle blend with the logo, a pattern fill,
@@ -22,7 +27,6 @@ has every click for later. **All shortcuts are Mac.**
 |---|---|---|
 | **New tool** | 7.4.8 Manipulate graphic objects | The **Blend tool** (Poster 1) and **clipping masks** (Poster 3). Neither has been taught this year |
 | **New in a project** | 7.4.3 Create or acquire graphics | Finding a free stock photo and citing the source (Poster 3) |
-| **New in a project** | 7.2.5 Preliminary sketches | Three paper thumbnails, one per poster |
 | **New in a project** | 7.2.9 Sample layout to stakeholders | Wednesday partner review of draft JPGs |
 | **New in a project** | 7.4.10 Color profiles | CMYK print document with bleed. Earlier it was only quiz questions |
 | **New in a project** | 7.4.9 Compression | Three web JPGs under 1 MB |
@@ -52,7 +56,7 @@ converted to grayscale and tinted blue, the same steps students use.
 
 | Day | Demo (10 to 15 min) | Work |
 |---|---|---|
-| **Mon** | BOARD deck: examples, then the practice artboard and 4 follow-along demos (blend, circle blend with logo, pattern fill, photo in text) | Break out: zoo or shelter, questions 1 to 3, thumbnails, a 3-artboard file, Poster 1 |
+| **Mon** | BOARD deck: examples, then the practice artboard and 4 follow-along demos (blend, circle blend with logo, pattern fill, photo in text) | Break out: zoo or shelter, questions 1 to 3, a 3-artboard file, Poster 1 |
 | **Tue** | Bringing in the pattern swatch, filling a shape, Scale with only Transform Patterns, a solid panel for type | Finish Poster 1, build Poster 2. Questions 5 and 6 |
 | **Wed** | Place (unlinked), Convert to Grayscale, tint, Clipping Mask > Make with type on top | Poster 3. Last 15 minutes: draft JPGs, partner review. Questions 7 to 10 |
 | **Thu** | Save As PDF (all artboards, bleed). Export As JPEG with Use Artboards | Revise, export. Questions 11 and 12 |
@@ -76,4 +80,4 @@ converted to grayscale and tinted blue, the same steps students use.
 | **Poster 1: Blend** (7.4.8) | A blend is clearly the focal point, fits the event, clean steps. Strong hierarchy | A blend is the focal point and works | A blend is present but not the focal point | No blend, or a broken one |
 | **Poster 2: Pattern** (7.4.2) | Brand Kit swatch, scaled well, runs under a solid shape, and the type reads clearly | Swatch used and readable | Pattern too busy or type hard to read | No pattern swatch |
 | **Poster 3: Clipping mask** (7.4.3, 7.4.8) | A fitting, cited animal photo clipped cleanly into type or a shape, on brand (tinted or chosen to match) | Photo clipped cleanly, source cited | Clipped but awkward, or no source | No clipping mask |
-| **Process and export** (7.2.5, 7.2.9, 7.4.10, 7.4.9) | 3 thumbnails, specific feedback with a change, a CMYK PDF with bleed, 3 RGB JPGs under 1 MB | All parts done, small errors | Missing one part | Missing two or more |
+| **Process and export** (7.2.9, 7.4.10, 7.4.9) | Specific feedback with a change, a CMYK PDF with bleed, 3 RGB JPGs under 1 MB | All parts done, small errors | Missing one part | Missing two or more |

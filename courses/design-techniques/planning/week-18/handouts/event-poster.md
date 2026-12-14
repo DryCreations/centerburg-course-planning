@@ -5,7 +5,6 @@
 ## Standards
 
 **7.2.10** Select and create visual design elements appropriate for the intended audience and use.
-**7.2.5** Make preliminary sketches showing placement of images and text on screen.
 **7.4.8** Manipulate graphic objects.
 **7.4.2** Select color, shape, size, and texture of objects.
 **7.4.3** Create or acquire graphics.
@@ -60,10 +59,10 @@ Plan three events that your place would really host. All three are for the same 
 
 3. List your three events: the name, the when, the where, and the detail for each.
 
-## Monday: Practice, plan, start Poster 1 (7.2.5, 7.4.8)
+## Monday: Practice, plan, start Poster 1 (7.4.8)
 
-Follow along on a practice artboard: a blend, a pattern fill, and a clipping mask. Then sketch 3 thumbnails
-(one for each poster), set up one file with 3 artboards, and build Poster 1 around a blend.
+Follow along on a practice artboard: a blend, a pattern fill, and a clipping mask. Then set up one file with
+3 artboards and build Poster 1 around a blend.
 
 4. Which blend did you use for Poster 1, and why does it fit the event?
 
@@ -107,5 +106,5 @@ Your print PDF, three web JPGs, and this sheet with every question answered, by 
 - **Poster 2, Pattern (7.4.2), 10 pts:** your pattern swatch, scaled well, with type that stays readable
 - **Poster 3, Clipping mask (7.4.3, 7.4.8), 10 pts:** an animal photo that fits, clipped cleanly into type or
   a shape
-- **Process and export (7.2.5, 7.2.9, 7.4.10, 7.4.9), 10 pts:** thumbnails, feedback with a change made, a
-  CMYK PDF, and RGB JPGs under 1 MB
+- **Process and export (7.2.9, 7.4.10, 7.4.9), 10 pts:** feedback with a change made, a CMYK PDF, and RGB
+  JPGs under 1 MB

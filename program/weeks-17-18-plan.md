@@ -25,7 +25,7 @@ Design sheet due after the quiz.
 | **Wed** | Keep building the Part 2 logo. Show `week-17/slides/dt-logo-ideas.pptx`: five animals, basic logo then details |
 | **Thu** | **Brand Kit:** pattern from your logo, then a badge with text on a path, exactly 2 colors. Slides `week-17/slides/dt-pattern-and-badge.pptx`, handout `pattern-and-badge.md` |
 | **Fri** | **Sub (2nd period).** Follow the Pattern and Badge slides, finalize, submit the Brand Kit by end of class: logo, pattern square, badge, PNG and SVG exports. Last assignment of the quarter starts Monday |
-| **Mon Dec 14** | **Event Poster Series** (`week-18/handouts/event-poster.md`). Present `week-18/slides/dt-event-poster-BOARD.pptx`, post `dt-event-poster-STEPS.pptx`. Starts with a follow-along on a practice artboard (blend, pattern fill, photo clipping mask). Then a made-up **zoo or animal shelter**, 3 events, thumbnails, and **Poster 1 with the Blend tool** (new) (7.2.10, 7.2.5, 7.4.8) |
+| **Mon Dec 14** | **Event Poster Series** (`week-18/handouts/event-poster.md`). Present `week-18/slides/dt-event-poster-BOARD.pptx`, post `dt-event-poster-STEPS.pptx`. Starts with a follow-along on a practice artboard (blend, pattern fill, photo clipping mask). Then a made-up **zoo or animal shelter**, 3 events, and **Poster 1 with the Blend tool** (new). No paper sketches required (7.2.10, 7.4.8) |
 | **Tue** | **Poster 2 with the Brand Kit pattern swatch** (7.4.2, 7.5.2, 7.5.3) |
 | **Wed** | **Poster 3: an animal photo in a clipping mask** (new), then partner feedback (7.4.3, 7.4.8, 7.2.9) |
 | **Thu** | Revise. Export one print PDF and 3 web JPGs (7.4.10, 7.4.9) |
