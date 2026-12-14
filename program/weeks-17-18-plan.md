@@ -1,12 +1,12 @@
 # Weeks 17 and 18 Plan: Mon Dec 7 to Fri Dec 18
 
-**Teacher-only.** Ten days until break. Q2 ends Fri Dec 18. A plan to adjust, not a calendar to post:
+**Teacher-only.** Ten days until break. Q2 ends Fri Dec 18. **Every class's work for the week is due Friday by the end of class.** A plan to adjust, not a calendar to post:
 hold the weekly outlines until the dates are firm.
 
 | Class | Week 17 (Dec 7 to 11) | Week 18 (Dec 14 to 18) |
 |---|---|---|
-| **Design Techniques** | Quiz Monday. Shape Builder logo. Brand Kit: pattern and badge | **Event Poster with the Blend tool** (new tool), due Fri Dec 18 |
-| **Video & Sound** | Finish the multicam video by Wednesday. Start the lip sync video: song approval and plan. Quiz moved to Mon Dec 14 | Quiz Monday. Record footage. Start editing |
+| **Design Techniques** | Quiz Monday. Shape Builder logo. Brand Kit: pattern and badge | **Event Poster with the Blend tool** (new tool), due Fri Dec 18 by the end of class |
+| **Video & Sound** | Finish the multicam video by Wednesday. Start the lip sync video: song approval and plan. Quiz moved to Mon Dec 14 | Quiz Monday. Record, sync, edit. **Lip sync video due Fri Dec 18** |
 | **Unmanned Aircraft Systems** | Missed-question review, tricky topics, waypoint flying Thursday, Part 107-style quiz Friday | GIS: Map Our Campus, practice tests |
 | **Middle School CS** | Marble Contraption using every Sim Lab part, quiz Friday | Design Your Own Game, due Fri Dec 18 |
 | **Yearbook** | Keep building winter spreads and the final edit | Wed Dec 16: Final Edit, Photos (Submission 4), Winter Spread (Draft). Fri Dec 18: Photo Quality, Check in 4 |
@@ -25,11 +25,11 @@ Design sheet due after the quiz.
 | **Wed** | Keep building the Part 2 logo. Show `week-17/slides/dt-logo-ideas.pptx`: five animals, basic logo then details |
 | **Thu** | **Brand Kit:** pattern from your logo, then a badge with text on a path, exactly 2 colors. Slides `week-17/slides/dt-pattern-and-badge.pptx`, handout `pattern-and-badge.md` |
 | **Fri** | **Sub (2nd period).** Follow the Pattern and Badge slides, finalize, submit the Brand Kit by end of class: logo, pattern square, badge, PNG and SVG exports. Last assignment of the quarter starts Monday |
-| **Mon Dec 14** | **Event Poster** (`week-18/handouts/event-poster.md`, slides `week-18/slides/dt-event-poster-blend.pptx`). New tool: the **Blend tool**. Show the 3 examples, demo, blend practice, 3 thumbnails (7.4.8, 7.2.5) |
+| **Mon Dec 14** | **Event Poster** (`week-18/handouts/event-poster.md`). Present `week-18/slides/dt-event-poster-BOARD.pptx`, post `dt-event-poster-STEPS.pptx`. Real company name, event details, new tool: the **Blend tool** and clipping masks. Blend practice, 3 thumbnails (7.2.10, 7.4.8, 7.2.5) |
 | **Tue** | Print setup (Tabloid, CMYK, bleed), focal point blend, clipping mask, then type (7.4.10, 7.2.10, 7.5.2, 7.5.3) |
 | **Wed** | Draft JPG, partner review, revise (7.2.9) |
 | **Thu** | Export a print PDF and a web JPG under 1 MB (7.4.10, 7.4.9) |
-| **Fri** | Turn in, gallery walk, missing work. Rubric: `week-18/teacher-notes.md` |
+| **Fri** | **Due by the end of class.** Turn in, gallery walk, missing work. Rubric: `week-18/teacher-notes.md` |
 
 **Ready next:** the InDesign unit in `courses/design-techniques/planning/later-indesign/` for January.
 
@@ -47,7 +47,8 @@ Design sheet due after the quiz.
 | **Mon Dec 14** | **Quiz** (`week-17/quiz.csv`, moved from Friday) |
 | **Mon Dec 14 (after the quiz)** | Groups check the lip sync plan: gear, locations, jobs |
 | **Tue to Wed** | Record: in class, or with a signed-out camera at home. Footage only: the song is the audio, so no mics needed |
-| **Thu to Fri** | Import, sync clips to the song with the same skills as the multicam, start the edit. Finish in January |
+| **Thu** | Import, sync clips to the song with the same skills as the multicam, start cutting |
+| **Fri** | Finish the cut, export H.264, **turn in by the end of class** (end of the quarter) |
 
 ## Unmanned Aircraft Systems
 
