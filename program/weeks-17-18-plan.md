@@ -1,6 +1,6 @@
 # Weeks 17 and 18 Plan: Mon Dec 7 to Fri Dec 18
 
-**Teacher-only.** Ten days until break. Q2 ends Fri Dec 18. **Every class's work for the week is due Friday by the end of class.** A plan to adjust, not a calendar to post:
+**Teacher-only.** Ten days until break. Q2 ends Fri Dec 18. **Every class's work for the week is due Friday by the end of class.** Tuesday on: grade check-ins in every class while students work (what is missing, what can still be turned in). A plan to adjust, not a calendar to post:
 hold the weekly outlines until the dates are firm.
 
 | Class | Week 17 (Dec 7 to 11) | Week 18 (Dec 14 to 18) |
@@ -26,7 +26,7 @@ Design sheet due after the quiz.
 | **Thu** | **Brand Kit:** pattern from your logo, then a badge with text on a path, exactly 2 colors. Slides `week-17/slides/dt-pattern-and-badge.pptx`, handout `pattern-and-badge.md` |
 | **Fri** | **Sub (2nd period).** Follow the Pattern and Badge slides, finalize, submit the Brand Kit by end of class: logo, pattern square, badge, PNG and SVG exports. Last assignment of the quarter starts Monday |
 | **Mon Dec 14** | **Event Poster Series** (`week-18/handouts/event-poster.md`). Present `week-18/slides/dt-event-poster-BOARD.pptx`, post `dt-event-poster-STEPS.pptx`. Starts with a follow-along on a practice artboard (blend, pattern fill, photo clipping mask). Then a made-up **zoo or animal shelter**, 3 events, and **Poster 1 with the Blend tool** (new). No paper sketches required (7.2.10, 7.4.8) |
-| **Tue** | **Poster 2 with the Brand Kit pattern swatch** (7.4.2, 7.5.2, 7.5.3) |
+| **Tue** | Patterns again (follow-along demo), then **Poster 2 with the Brand Kit pattern swatch** (7.4.2, 7.5.2, 7.5.3) |
 | **Wed** | **Poster 3: an animal photo in a clipping mask** (new), then partner feedback (7.4.3, 7.4.8, 7.2.9) |
 | **Thu** | Revise. Export one print PDF and 3 web JPGs (7.4.10, 7.4.9) |
 | **Fri** | **All 3 due by the end of class.** Gallery walk, missing work. Rubric: `week-18/teacher-notes.md` |
@@ -65,7 +65,7 @@ docs, a chart of the day, or a short Gimkit. Then the day's activity.
 | **Thu** | **Fly the waypoint missions** on the two Mavic 3 Classics. Rain plan: build routes in DJI Fly, props off |
 | **Fri** | **Quiz, Part 107 style** (`week-17/quiz.csv`, 20 figure questions). Students open `week-17/quiz-supplement-pages.pdf`. Then update miss lists |
 | **Mon Dec 14** | **Quiz review, follow along:** question, zoom, answer, practice for six topics (class average 64%). Sheet `week-18/handouts/quiz-review-follow-along.md` matches the board 1:1 |
-| **Tue** | **Plan a waypoint shot** to record: Part 107 limits, shot types, build in DJI Fly (`week-18/handouts/waypoint-shot-plan.md`) |
+| **Tue** | Finish the quiz review from #11. Then **waypoints indoors**: log in, build a route, plan a shot (`week-18/handouts/waypoint-shot-plan.md`). Brainstorm a cold week |
 | **Wed** | **Fly and record the shot** (moved up: Thursday looks like rain) |
 | **Thu** | Rain day: chart stations in pairs, finish the review handout |
 | **Fri** | Backup flight day, or review. Everything turned in |

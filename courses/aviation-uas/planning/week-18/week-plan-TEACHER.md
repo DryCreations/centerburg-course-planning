@@ -35,8 +35,8 @@ Strong: Q11 RP 17 (8 of 8), Q4, Q5, Q7, Q14 (7 of 8).
 | Day | Plan | Slides | Sheet |
 |---|---|---|---|
 | **Mon** | Almost all follow-along review. For each topic: the quiz question alone (partners discuss), a full-screen zoom of the figure, the answer with why, remember, and the trap, then practice on the same idea and a check slide. Six topics, 21 numbered items, #22 to wrap up | `slides/uas-monday-dec-14.pptx` | `handouts/quiz-review-follow-along.md` (numbers match the board 1:1) |
-| **Tue** | Plan a waypoint shot: the Part 107 rules that still apply (always in sight, under 400 ft, not over people), what makes a good shot, four shot types (reveal, pull-back, flyover, arc), build it in DJI Fly with props off, show me | `slides/uas-tuesday-dec-15.pptx` | `handouts/waypoint-shot-plan.md` |
-| **Wed** | **Fly and record the shot** if it is dry. Go/no-go, before-takeoff check, each team flies | `slides/uas-wednesday-dec-16.pptx` | Shot plan, question 15 |
+| **Tue** | **Finish the review from #11** (weather, density altitude, Chart Supplement, then #22). Then waypoints indoors: re-log the drones, log in to DJI Fly, build and save a route with the Waypoint Shot Plan, show me. Brainstorm a cold, wet week. Walk around for grade check-ins | `slides/uas-tuesday-dec-15.pptx` | `handouts/waypoint-shot-plan.md`, Follow Along #11 to #22 |
+| **Wed** | **Fly and record the shot** if it is dry and above the drone's minimum temperature. Otherwise finish routes and review. Go/no-go, before-takeoff check, each team flies | `slides/uas-wednesday-dec-16.pptx` | Shot plan, question 15 |
 | **Thu** | **Rain day.** Chart stations in pairs (answers in the speaker notes) | `slides/uas-thursday-dec-17.pptx` | |
 | **Fri** | **Backup flight** or a second take. Rain: clips and stations. Everything turned in | `slides/uas-friday-dec-18.pptx` | |
 
