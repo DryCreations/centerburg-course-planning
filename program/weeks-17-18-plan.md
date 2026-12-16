@@ -66,7 +66,7 @@ docs, a chart of the day, or a short Gimkit. Then the day's activity.
 | **Fri** | **Quiz, Part 107 style** (`week-17/quiz.csv`, 20 figure questions). Students open `week-17/quiz-supplement-pages.pdf`. Then update miss lists |
 | **Mon Dec 14** | **Quiz review, follow along:** question, zoom, answer, practice for six topics (class average 64%). Sheet `week-18/handouts/quiz-review-follow-along.md` matches the board 1:1 |
 | **Tue** | Finish the quiz review from #11. Then **waypoints indoors**: log in, build a route, plan a shot (`week-18/handouts/waypoint-shot-plan.md`). Brainstorm a cold week |
-| **Wed** | **Fly and record the shot** (moved up: Thursday looks like rain) |
+| **Wed** | Quiz review from #11, then back to waypoints: 4 routes per team (reveal, pull-back, flyover, arc). Fly if weather allows. After break: cut the shots into one school clip, then GIS |
 | **Thu** | Rain day: chart stations in pairs, finish the review handout |
 | **Fri** | Backup flight day, or review. Everything turned in |
 

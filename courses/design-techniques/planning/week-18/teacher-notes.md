@@ -15,6 +15,10 @@ required or graded. Students start in Illustrator.
 
 **The board opener lists 4 standards** (7.4.8, 7.4.2, 7.4.3, 7.2.10). The full list is on the handout.
 
+**Wednesday is a clipping mask follow-along.** Post `clip-demo/demo-photo-lion.jpg` before class. The deck walks
+through four uses (photo in words, in a circle, in the logo, adjust and trim to the page) with a Mac key sheet,
+then Poster 3. Tuesday was a pattern refresher.
+
 **Monday starts with a follow-along.** Everyone opens a practice artboard, pastes in their logo and pattern
 (or a circle if the logo is not done), downloads `poster-blend/practice-photo-sea-turtle.jpg` from Classroom,
 and copies your clicks for four quick demos: a blend, a centered circle blend with the logo, a pattern fill,

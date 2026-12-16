@@ -12,8 +12,9 @@
 
 **7.11.14** Perform and analyze a preflight assessment.
 
-Your team plans one recorded shot that the drone flies on its own using waypoints. The goal is a smooth
-shot someone would want to watch, flown inside every rule.
+Your team plans recorded shots that the drone flies on its own using waypoints: one route for each of the
+four shot types. After break we cut them into one clip of the school. Each shot should be smooth, something
+someone would want to watch, and flown inside every rule.
 
 ---
 

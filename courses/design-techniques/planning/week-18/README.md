@@ -14,3 +14,5 @@ last day of Q2).
 | `poster-blend/example-*.png` | In the decks | The Harbor Point Zoo series, plus two more blend posters |
 | `poster-blend/` (other images) | In the decks | Step images, anatomy, thumbnails, hierarchy |
 | `program/slides/monday-dec-14.pptx` to `friday-dec-18.pptx` | Board | Daily opener and Do Now |
+| `clip-demo/demo-photo-lion.jpg` | **Post Wednesday** | The demo photo for the clipping mask follow-along (Wikimedia Commons, credit in `week-17/shape-builder-lab/photos/CREDITS.md`) |
+| `clip-demo/` (other images) | In the Wednesday deck | Clipping mask steps and the Big Cats example |
