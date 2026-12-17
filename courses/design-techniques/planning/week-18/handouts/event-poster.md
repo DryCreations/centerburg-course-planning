@@ -5,24 +5,35 @@
 ## Standards
 
 **7.2.10** Select and create visual design elements appropriate for the intended audience and use.
+
 **7.4.8** Manipulate graphic objects.
+
 **7.4.2** Select color, shape, size, and texture of objects.
+
 **7.4.3** Create or acquire graphics.
+
 **7.5.2** Mix families of type within a project.
+
 **7.5.3** Select appropriate kerning, leading, tracking, and other related formatting.
+
 **7.2.9** Provide a sample layout to stakeholders for review.
+
 **7.4.10** Describe and select color profiles (e.g., Red Green Blue [RGB], Cyan Magenta Yellow Key [CMYK], Pantone).
+
 **7.4.9** Compress and decompress graphic files.
 
-Your animal logo now belongs to a **made-up zoo, aquarium, nature center, or animal shelter** that does not
-exist. Update your logo, badge, and pattern so they fit that place. Then design **three 11 x 17 posters**
-for three of its events, a matching series. Each poster shows off a different tool:
+Update your logo to match a made-up zoo, aquarium, nature center, or animal shelter that does not exist. Then
+design **three 11 x 17 posters** for three of its events, a matching series. Each poster shows off a
+different tool:
 
-- **Poster 1: the Blend tool** (new)
+- **Poster 1: the Blend tool**
 - **Poster 2: your pattern swatch** from the Brand Kit
-- **Poster 3: a clipping mask,** with an animal photo inside your type or a shape (new)
+- **Poster 3: a clipping mask,** with an animal photo inside your type or a shape
 
-The step-by-step slides and example posters are posted with this assignment. Shortcuts are for Mac.
+The step-by-step slides and example posters are posted with this assignment.
+
+The days of the week are rough goalposts to hit, you should work ahead when work for one day. Continue
+revising and improving your work each day.
 
 ---
 
@@ -71,40 +82,25 @@ Follow along on a practice artboard: a blend, a pattern fill, and a clipping mas
 Fill a big shape with your pattern swatch. Scale the pattern so it reads well, and put a solid shape behind
 your type so it stays readable.
 
-5. How did you keep your type readable on top of the pattern?
-6. Which 2 type families are you using across the series, and what job does each one do?
+5. Which 2 type families are you using across the series, and what job does each one do?
 
 ## Wednesday: Poster 3, a clipping mask, then feedback (7.4.3, 7.4.8, 7.2.9)
 
 Find a photo of an animal from your zoo or shelter. Clip it inside your event name or a big shape. Then
 export a draft JPG of all three posters and trade with a partner.
 
-7. Where did your photo come from? Use free sources: Adobe Stock free photos, Unsplash, Pexels, or
-   Wikimedia Commons.
-8. About your partner's posters: where did your eye go first on each one?
-9. About your partner's posters: what is one thing to fix?
-10. What feedback did you get, and what did you change?
+6. Where did your photo come from? Use free sources: Adobe Stock free photos, Unsplash, Pexels, or Wikimedia
+   Commons. Many will be blocked at the moment, either use the same photo that you based on the logo on, or
+   find an unblocked source.
+7. What feedback did you get, and what did you change?
 
 ## Thursday: Finish and export (7.4.10, 7.4.9)
 
 Export one print PDF with all three posters, plus a web JPG of each poster.
 
-11. Why does the print file use CMYK and the web files use RGB?
-12. How big is each JPG? Get every JPG under 1 MB.
+8. Why does the print file use CMYK and the web files use RGB?
+9. How big is each JPG? Get every JPG under 1 MB.
 
 ## Friday: Turn it in
 
 Your print PDF, three web JPGs, and this sheet with every question answered, by the end of class.
-
----
-
-## Graded on (50 points)
-
-- **Zoo or shelter and events (7.2.10), 10 pts:** a real-sounding name, updated logo, and all 6 parts on
-  every poster
-- **Poster 1, Blend (7.4.8), 10 pts:** a blend people see first, a clear event name, and readable details
-- **Poster 2, Pattern (7.4.2), 10 pts:** your pattern swatch, scaled well, with type that stays readable
-- **Poster 3, Clipping mask (7.4.3, 7.4.8), 10 pts:** an animal photo that fits, clipped cleanly into type or
-  a shape
-- **Process and export (7.2.9, 7.4.10, 7.4.9), 10 pts:** feedback with a change made, a CMYK PDF, and RGB
-  JPGs under 1 MB

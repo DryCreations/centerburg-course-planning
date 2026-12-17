@@ -15,6 +15,10 @@ required or graded. Students start in Illustrator.
 
 **The board opener lists 4 standards** (7.4.8, 7.4.2, 7.4.3, 7.2.10). The full list is on the handout.
 
+**Thursday covers what the sheet asks** (the posted sheet has 9 questions): type families, photo source (many
+sites are blocked, so the logo's base photo is fine), quick feedback, CMYK vs RGB, checking JPG size on a Mac
+(Cmd+I), export steps, and turning in on Classroom. Friday repeats the turn-in checklist.
+
 **Wednesday is a clipping mask follow-along.** Post `clip-demo/demo-photo-lion.jpg` before class. The deck walks
 through four uses (photo in words, in a circle, in the logo, adjust and trim to the page) with a Mac key sheet,
 then Poster 3. Tuesday was a pattern refresher.
