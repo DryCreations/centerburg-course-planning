@@ -1,6 +1,6 @@
 # Weeks 17 and 18 Plan: Mon Dec 7 to Fri Dec 18
 
-**Teacher-only.** Ten days until break. Q2 ends Fri Dec 18. **Every class's work for the week is due Friday by the end of class.** Tuesday on: grade check-ins in every class while students work (what is missing, what can still be turned in). A plan to adjust, not a calendar to post:
+**Teacher-only.** Ten days until break. Q2 ends Fri Dec 18. **Every class's work for the week is due Friday by the end of class.** Tuesday on: grade check-ins in every class while students work (what is missing, what can still be turned in). Thursday and Friday decks add a "Bring Up Your Grade" slide after every class opener. A plan to adjust, not a calendar to post:
 hold the weekly outlines until the dates are firm.
 
 | Class | Week 17 (Dec 7 to 11) | Week 18 (Dec 14 to 18) |
@@ -67,8 +67,8 @@ docs, a chart of the day, or a short Gimkit. Then the day's activity.
 | **Mon Dec 14** | **Quiz review, follow along:** question, zoom, answer, practice for six topics (class average 64%). Sheet `week-18/handouts/quiz-review-follow-along.md` matches the board 1:1 |
 | **Tue** | Finish the quiz review from #11. Then **waypoints indoors**: log in, build a route, plan a shot (`week-18/handouts/waypoint-shot-plan.md`). Brainstorm a cold week |
 | **Wed** | Quiz review from #11, then back to waypoints: 4 routes per team (reveal, pull-back, flyover, arc). Fly if weather allows. After break: cut the shots into one school clip, then GIS |
-| **Thu** | Rain day: chart stations in pairs, finish the review handout |
-| **Fri** | Backup flight day, or review. Everything turned in |
+| **Thu** | Work day: missing work first, finish 4 routes, fly only if dry and warm enough. Backup: chart stations |
+| **Fri** | Last day of Q2: everything turned in. Fly if the weather allows |
 
 **Tools (free, web-based):** Google Earth (<https://earth.google.com/web>) for imagery, measuring, and
 elevation. Google My Maps (<https://www.google.com/maps/d>) for map layers, shared to Classroom with

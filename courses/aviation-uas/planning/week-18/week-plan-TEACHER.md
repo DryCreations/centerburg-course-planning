@@ -37,8 +37,8 @@ Strong: Q11 RP 17 (8 of 8), Q4, Q5, Q7, Q14 (7 of 8).
 | **Mon** | Almost all follow-along review. For each topic: the quiz question alone (partners discuss), a full-screen zoom of the figure, the answer with why, remember, and the trap, then practice on the same idea and a check slide. Six topics, 21 numbered items, #22 to wrap up | `slides/uas-monday-dec-14.pptx` | `handouts/quiz-review-follow-along.md` (numbers match the board 1:1) |
 | **Tue** | **Finish the review from #11** (weather, density altitude, Chart Supplement, then #22). Then waypoints indoors: re-log the drones, log in to DJI Fly, build and save a route with the Waypoint Shot Plan, show me. Brainstorm a cold, wet week. Walk around for grade check-ins | `slides/uas-tuesday-dec-15.pptx` | `handouts/waypoint-shot-plan.md`, Follow Along #11 to #22 |
 | **Wed** | **Changed:** low attendance Tuesday, so Tuesday was route planning instead of review. Today: the review from #11 (if attendance is good), then back to waypoints: each team builds 4 routes, one per shot type, and saves them. Fly if dry and warm enough. After break: cut the 4 shots into one school clip in Premiere, then GIS | `slides/uas-wednesday-dec-16.pptx` | Follow Along #11 to #22, shot plan |
-| **Thu** | **Rain day.** Chart stations in pairs (answers in the speaker notes) | `slides/uas-thursday-dec-17.pptx` | |
-| **Fri** | **Backup flight** or a second take. Rain: clips and stations. Everything turned in | `slides/uas-friday-dec-18.pptx` | |
+| **Thu** | Work day: missing work first (grade conferences), finish the 4 routes, fly only if dry and warm enough. Backup: chart stations, Follow Along #11 to #22 | `slides/uas-thursday-dec-17.pptx` | |
+| **Fri** | Last day of Q2: everything turned in, grade conferences, fly if the weather allows. After break: cut the shots into one school clip, then GIS | `slides/uas-friday-dec-18.pptx` | |
 
 **Monday pacing (about 40 minutes without the optional items):** items #3, #6, #12, #15, #17, and #21 are
 marked Optional on the board and the sheet. Skip them if you are short on time. Students can finish them
